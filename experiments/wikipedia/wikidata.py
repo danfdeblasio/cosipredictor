@@ -40,7 +40,7 @@ NEAR_FIELDS = ["Molecular biology", "Cell biology", "Genetics", "Biochemistry", 
                "Neuroscience", "Pharmacology", "Immunology", "Oncology", "Statistics", "Machine learning",
                "Computer science", "Chemistry", "Physics", "Mathematics"]
 SEED_CATEGORIES = ["Bioinformatics", "Computational biology"]
-LONNIE_EXAMPLES = ["Mexico City", "Nice", "Edinburgh", "Athens, Ohio", "Elon Musk", "Airport", "Airplane",
+LONNIE_EXAMPLES = ["Mexico City", "Nice", "Edinburgh", "Athens, Ohio", "Frida Kahlo", "Airport", "Airplane",
                    "Mother", "Father", "Food"]
 BIOINFO_SOURCE = "Bioinformatics/Comp. biology categories"
 

@@ -10,30 +10,30 @@ Labelled sample: 172 WikiProject Computational Biology articles against 125 near
 
 | Method | All controls | Everyday | Random | Nearby fields | No biographies |
 |---|---|---|---|---|---|
-| Dan's tool: top score (title+keywords+text) | 0.725 | 0.927 | 0.884 | 0.637 | 0.749 |
-| Top score, title removed | 0.735 | 0.914 | 0.877 | 0.656 | 0.754 |
-| Top score, text only | 0.777 | 0.856 | 0.912 | 0.709 | 0.781 |
+| Dan's tool: top score (title+keywords+text) | 0.725 | 0.93 | 0.884 | 0.637 | 0.749 |
+| Top score, title removed | 0.735 | 0.916 | 0.877 | 0.656 | 0.754 |
+| Top score, text only | 0.777 | 0.857 | 0.912 | 0.709 | 0.781 |
 | Variance (all fields) | 0.739 | 0.941 | 0.909 | 0.645 | 0.764 |
 | Entropy (all fields, lower = more peaked) | 0.746 | 0.942 | 0.917 | 0.653 | 0.774 |
-| Learned on COSI scores + length + biography flag (5-fold CV) | 0.757 | 0.581 | 0.743 | 0.778 | 0.76 |
-| Text classifier trained on Wikipedia (5-fold CV) | 0.947 | 0.994 | 0.99 | 0.924 | 0.943 |
+| Learned on COSI scores + length + biography flag (5-fold CV) | 0.757 | 0.579 | 0.744 | 0.778 | 0.76 |
+| Text classifier trained on Wikipedia (5-fold CV) | 0.948 | 0.995 | 0.99 | 0.925 | 0.943 |
 
 ### Minimum lead length
 
 | Min. characters | CompBio kept | Others kept | Dan's tool | Text only | Step-1 classifier |
 |---|---|---|---|---|---|
-| 0 | 172 | 192 | 0.725 | 0.777 | 0.947 |
+| 0 | 172 | 192 | 0.725 | 0.777 | 0.948 |
 | 100 | 167 | 186 | 0.728 | 0.787 | 0.947 |
 | 200 | 157 | 170 | 0.719 | 0.776 | 0.943 |
-| 300 | 146 | 151 | 0.713 | 0.764 | 0.938 |
+| 300 | 146 | 151 | 0.713 | 0.764 | 0.939 |
 | 500 | 119 | 113 | 0.697 | 0.737 | 0.934 |
 
 ### Biographies
 
 |  | Dan's tool (median top score) | Step-1 classifier (median) |
 |---|---|---|
-| CompBio biographies (n = 25) | 0.162 | 0.7 |
-| Other CompBio articles | 0.457 | 0.742 |
+| CompBio biographies (n = 25) | 0.162 | 0.695 |
+| Other CompBio articles | 0.457 | 0.743 |
 
 ## Hide-and-seek
 
@@ -41,22 +41,22 @@ Labelled sample: 172 WikiProject Computational Biology articles against 125 near
 
 | Method | AUC | Hidden in top 100 | Top 500 | Top 1000 | Recall top 1% | Top 5% | Top 10% |
 |---|---|---|---|---|---|---|---|
-| Step-1 classifier, labelled sample only | 0.933 | 88 | 366 | 612 | 0.138 | 0.498 | 0.716 |
+| Step-1 classifier, labelled sample only | 0.933 | 88 | 367 | 613 | 0.138 | 0.499 | 0.717 |
 | Dan's tool: top COSI score | 0.644 | 16 | 73 | 141 | 0.026 | 0.112 | 0.213 |
 | Top COSI score, text only | 0.7 | 31 | 142 | 226 | 0.046 | 0.179 | 0.288 |
 | Variance of COSI scores | 0.651 | 16 | 73 | 143 | 0.026 | 0.112 | 0.214 |
 | Entropy of COSI scores (lower = more peaked) | 0.656 | 16 | 74 | 148 | 0.028 | 0.117 | 0.22 |
-| Step-1 classifier, more data (2-fold cross-fitting) | 0.96 | 78 | 308 | 458.5 | 0.207 | 0.661 | 0.855 |
+| Step-1 classifier, more data (2-fold cross-fitting) | 0.96 | 78 | 308.5 | 458.5 | 0.207 | 0.66 | 0.855 |
 
 ### Median percentile of hidden articles
 
 | Class | n | Step-1 (labelled only) | Step-1 (more data) | Dan's tool |
 |---|---|---|---|---|
 | Stub | 350 | 0.981 | 0.992 | 0.706 |
-| Start | 664 | 0.976 | 0.988 | 0.687 |
+| Start | 664 | 0.977 | 0.989 | 0.687 |
 | C | 233 | 0.979 | 0.984 | 0.748 |
-| B | 91 | 0.969 | 0.984 | 0.858 |
-| Biographies | 266 | 0.979 | 0.989 | 0.356 |
+| B | 91 | 0.97 | 0.984 | 0.858 |
+| Biographies | 266 | 0.98 | 0.989 | 0.356 |
 
 ## Blind review
 
@@ -98,7 +98,7 @@ Spearman correlation with the WikiProject quality class (Stub = 1 … GA = 5), C
 ## Caveats
 
 - One annotator labelled the review sheet; a second annotator is recommended.
-- Labels for articles 21–30 were first drafted with another AI assistant and then checked by the annotator.
+- Labels for articles 21–30 were made by the annotator; another AI assistant only formatted them.
 - Labels for articles 44, 46, 62, 68, 79, 96 and 98 were set by the agent from the annotator's description, under the agreed rules.
 - The hide-and-seek pool counts every candidate outside the collection as not CompBio; some are, so the metrics are a lower bound.
 - `list=random` cannot be seeded: the random controls are the titles stored in `sets.json`.

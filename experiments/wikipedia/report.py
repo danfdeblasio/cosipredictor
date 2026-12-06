@@ -126,7 +126,7 @@ def build_report(ev, hs, sheet, key, meta):
 
     s += ["## Caveats", "",
           "- One annotator labelled the review sheet; a second annotator is recommended.",
-          "- Labels for articles 21–30 were first drafted with another AI assistant and then checked by the annotator.",
+          "- Labels for articles 21–30 were made by the annotator; another AI assistant only formatted them.",
           f"- Labels for articles {AGENT_SET} were set by the agent from the annotator's description, under the "
           "agreed rules.",
           "- The hide-and-seek pool counts every candidate outside the collection as not CompBio; some are, so the "
