@@ -514,3 +514,119 @@ def test_build_report_sections_and_privacy(report):
     assert "2026-11-20" in md and "model-16.joblib" in md and "Python 3.12" in md
     assert "44, 46, 62, 68, 79, 96" in md and "21–30" in md
     assert "secret description" not in md  # no article text in the report
+
+
+# --- quality.py (Problem 2) ---------------------------------------------------
+
+@pytest.fixture(scope="module")
+def quality():
+    return _load("quality")
+
+
+def test_quality_predicts_by_page_size(quality):
+    lengths = [1000, 1200, 5000, 6000, 20000, 25000, 90000, 100000]
+    classes = ["Stub", "Stub", "Start", "Start", "C", "C", "B", "B"]
+    m = quality.fit_class_model(lengths, classes)
+    assert quality.predict_class(m, [800, 5500, 22000, 95000]) == ["Stub", "Start", "C", "B"]
+    assert quality.predict_class(m, [0, 10 ** 9]) == ["Stub", "GA"]  # clipped to the scale
+
+
+def test_quality_class_limits_are_increasing(quality):
+    m = quality.fit_class_model([1000, 5000, 20000, 90000], ["Stub", "Start", "C", "B"])
+    limits = list(quality.class_limits(m).values())
+    assert list(quality.class_limits(m)) == ["Stub->Start", "Start->C", "C->B", "B->GA"]
+    assert limits == sorted(limits)
+    assert quality.predict_class(m, [limits[0] - 1, limits[0] + 1]) == ["Stub", "Start"]
+
+
+def test_quality_scores_and_confusion(quality):
+    y, p = [1, 2, 3, 4], [1, 3, 3, 2]
+    assert quality.scores(y, p) == {"exact": 0.5, "within_one": 0.75, "mae": 0.75}
+    cm = quality.confusion(y, p)
+    assert cm[0][0] == 1 and cm[1][2] == 1 and cm[3][1] == 1 and sum(map(sum, cm)) == 4
+
+
+def test_quality_evaluate_reports_every_method(quality):
+    rng = np.random.default_rng(0)
+    classes = [c for c in ["Stub", "Start", "C", "B", "GA"] for _ in range(10)]
+    lengths = [float(np.exp(6 + 1.5 * quality.Q[c] + rng.normal(0, 0.2))) for c in classes]
+    res = quality.evaluate(lengths, classes)
+    assert res["n"] == 50 and set(res["n_by_class"].values()) == {10}
+    assert "Baseline: always Start" in res["methods"] and len(res["methods"]) == 4
+    assert res["methods"]["Linear regression (rounded)"]["exact"] > res["methods"]["Baseline: always Start"]["exact"]
+    assert sum(map(sum, res["confusion"])) == 50
+
+
+# --- expand.py (bigger search) ------------------------------------------------
+
+@pytest.fixture(scope="module")
+def expand():
+    return _load("expand")
+
+
+def test_select_new_filters_known_lists_and_rare_links(expand):
+    deep = {"Gene X": "Category:A", "Known": "Category:A", "List of tools": "Category:A"}
+    links = {"Gene X": 5, "Tool Y": 3, "Rare Z": 2, "Known": 9}
+    new = expand.select_new(deep, links, known={"Known"}, min_links=3)
+    assert set(new) == {"Gene X", "Tool Y"}
+    assert new["Gene X"] == "deep category; linked to 5 collection articles"
+    assert new["Tool Y"] == "linked to 3 collection articles"
+
+
+def test_deep_categories_walks_subcategories_to_max_depth(expand, tmp_path):
+    tree = {"Category:S": ["P1", "Category:D2"], "Category:D2": ["P2", "Category:D3"], "Category:D3": ["P3"]}
+
+    def api(params):
+        out = [{"ns": 14 if m.startswith("Category:") else 0, "title": m} for m in tree.get(params["cmtitle"], [])]
+        return {"query": {"categorymembers": out}}
+
+    (tmp_path / "d2").mkdir()
+    (tmp_path / "d3").mkdir()
+    assert set(expand.deep_categories(str(tmp_path / "d2"), ["Category:S"], api=api, max_depth=2)) == {"P1", "P2"}
+    found = expand.deep_categories(str(tmp_path / "d3"), ["Category:S"], api=api, max_depth=3)
+    assert found == {"P1": "Category:S", "P2": "Category:D2", "P3": "Category:D3"}
+
+
+def test_backlinks_counts_and_follows_continuation(expand, tmp_path):
+    def api(params):
+        if "lhcontinue" not in params:
+            pages = [{"title": "T1", "linkshere": [{"title": "L"}]}, {"title": "T2", "linkshere": [{"title": "L"}]}]
+            return {"query": {"pages": pages}, "continue": {"lhcontinue": "k"}}
+        return {"query": {"pages": [{"title": "T2", "linkshere": [{"title": "M"}]}]}}
+
+    assert expand.backlinks(str(tmp_path), ["T1", "T2"], api=api) == {"L": 2, "M": 1}
+    assert expand.backlinks(str(tmp_path), ["T1", "T2"], api=lambda p: pytest.fail("resumed")) == {"L": 2, "M": 1}
+
+
+def test_training_sets_use_controls_and_pool_negatives(expand):
+    import pandas as pd
+
+    def rec(t):
+        return {"title": t, "query": t, "status": "ok", "text": "x " * 50, "description": "", "categories": []}
+
+    articles = {t: rec(t) for t in ["C1", "C2", "N1", "R1", "E1", "P1", "P2"]}
+    sets = {"near": {"Genetics": ["N1"]}, "random": ["R1"], "easy": ["E1", "C2"]}
+    pool = pd.DataFrame({"title": ["P1", "P2"], "used_as_negative": [True, False]})
+    pos, neg = expand.training_sets({"C1": "B", "C2": "C"}, sets, articles, pool)
+    assert sorted(r["title"] for r in pos) == ["C1", "C2"]
+    assert sorted(r["title"] for r in neg) == ["E1", "N1", "P1", "R1"]
+
+
+def test_saved_step1_classifier_loads():
+    import joblib
+    clf = joblib.load(os.path.join(WIKI_DIR, "models", "step1_classifier.joblib"))
+    p = clf.predict_proba(["Sequence alignment. Bioinformatics method. Sequence alignment compares DNA and protein "
+                           "sequences to find similar regions.", "Mexico City. Capital of Mexico. Mexico City is "
+                                                                 "the capital and largest city of Mexico."])[:, 1]
+    assert p[0] > 0.5 > p[1]
+
+
+# --- labelled_list.py (the 172 positives and 192 negatives) --------------------
+
+def test_best_cutoff_and_confusion():
+    import pandas as pd
+    ll = _load("labelled_list")
+    assert ll.best_cutoff([0, 0, 1, 1], [0.1, 0.2, 0.3, 0.9]) == 0.3
+    T = pd.DataFrame({"label": ["positive (CompBio)", "negative", "negative"],
+                                        "says": [True, True, False]})
+    assert ll.confusion(T, "says") == {"TP": 1, "FN": 0, "FP": 1, "TN": 1}
