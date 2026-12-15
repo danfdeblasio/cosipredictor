@@ -660,3 +660,45 @@ def test_top100_table_labels_and_sources():
     assert T.labelled_by.tolist() == [tl.BLIND_AI, tl.BLIND, tl.CONFIRMED, tl.CONFIRMED]
     with pytest.raises(ValueError):
         tl.top100_table(pool, key, sheet, p3.head(1), n=4, blind_n=2)
+
+
+def test_candidate_table_ranks_and_groups():
+    import pandas as pd
+    cl = _load("candidate_list")
+    pool = pd.DataFrame({"title": list("abc"), "url": "u", "description": [None, "d", "e"],
+                         "source": [cl.CORE, "Genetics", "Physics"], "bio": [False, True, False],
+                         "score": [0.2, 0.9, 0.6], "proto": [0.7, 0.1, 0.5], "cosi": "X", "cosi_score": 0.3,
+                         "used_as_negative": [False, False, True]})
+    T = cl.candidate_table(pool)
+    assert T.title.tolist() == ["b", "c", "a"] and T["rank"].tolist() == [1, 2, 3]
+    assert T.my_says_compbio.tolist() == [True, True, False]
+    assert T.group.tolist() == ["related field", "related field", "Bioinformatics/Computational biology"]
+    assert T.description.tolist() == ["d", "e", ""]
+
+
+def test_hideseek_return_hidden_ranks():
+    hs = _load("hideseek")
+    res, scores, ranks = hs.hideseek(*_toy_hide_data(), _FakeCOSI(), n_neg=10, return_hidden=True)
+    assert len(ranks) == res["n_hidden"]
+    assert list(ranks.columns) == ["title", "cls", "bio", "proto", "more", "dan", "proto_score", "more_score",
+                                   "dan_score"]
+    assert ranks[["proto", "more", "dan"]].apply(lambda c: c.between(0, 1).all()).all()
+    assert int(ranks.bio.sum()) == res["bio"]["n"]
+
+
+# --- fig_biographies.py (Figure S2) ------------------------------------------
+
+
+def test_found_at_cutoff_and_blind_counts():
+    import pandas as pd
+    fb = _load("fig_biographies")
+    r = fb.found_at_cutoff(np.array([0.9, 0.1, 0.8, 0.7, 0.2]), np.array([True, True, False, False, False]), 0.5)
+    assert (r["bio_found"], r["n_bio"], r["other_found"], r["n_other"]) == (1, 2, 2, 3)
+    assert r["share_bio"] == 0.5 and 0 <= r["p"] <= 1
+    key = pd.DataFrame({"id": [1, 2, 3], "found_by": ["Dan", "Wikipedia classifier", "Both"],
+                        "bio": [False, True, False]})
+    sheet = pd.DataFrame({"id": [1, 2, 3], "is_compbio (yes/no/unsure)": ["no", "yes", "unsure"]})
+    b = fb.blind_counts(key, sheet)
+    assert b["dan"]["other"] == {"yes": 0, "unsure": 1, "no": 1}
+    assert b["mine"]["bio"] == {"yes": 1, "unsure": 0, "no": 0}
+    assert b["mine"]["other"]["unsure"] == 1

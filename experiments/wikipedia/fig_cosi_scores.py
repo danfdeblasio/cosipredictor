@@ -1,4 +1,8 @@
-"""Figure S1: why the COSI predictor needs a cutoff of 0.204, and how it compares with the CompBio classifier.
+"""Figure S1: the CompBio classifier, with the COSI predictor's scores as a reference, and where the cutoff of 0.204
+for the COSI top score comes from.
+
+The two tools do different jobs: the COSI predictor assigns ISMB abstracts to the 21 COSI tracks; the CompBio
+classifier says whether a Wikipedia article is computational biology. The COSI scores are shown as a reference.
 
 The COSI predictor has no "not computational biology" class, so every score made from its 21 COSI probabilities is
 tried as a CompBio score. Each article is given to the predictor as its three fields, as on the website
@@ -21,9 +25,9 @@ Same 364 articles, folds and seed as evaluate.py (score_frame).
 (C) The same for the CompBio classifier at its pre-set cutoff of 0.5.
 (D) ROC curves, with the cutoffs of B and C.
 (E) COSI top score against the CompBio classifier, with both cutoffs; counts of CompBio articles per quadrant.
-(F) Sensitivity, specificity and accuracy at each score's best cutoff (largest J on this sample, so optimistic) for
-    the COSI top score, the sums of the 2 and 3 highest COSI probabilities and the two best other COSI-based scores,
-    against the CompBio classifier at its pre-set cutoff of 0.5.
+(F) Sensitivity, specificity and accuracy of the CompBio classifier at its pre-set cutoff of 0.5 and, as a
+    reference, of the COSI top score, the sums of the 2 and 3 highest COSI probabilities and two other COSI-based
+    scores, each at its best cutoff (largest J on this sample, so optimistic).
 The Mann-Whitney U tests (within the 172 CompBio articles, biographies against the rest, for each method) are
 printed and saved in the json, for the figure legend.
 
@@ -174,11 +178,11 @@ def scatter_panel(ax, L, dan_cut):
 
 
 # panel F: (heading, rows); rows are (column, label)
-GROUPS = [("Summing COSI probabilities barely helps",
+GROUPS = [(None, [(MINE_COL, "CompBio classifier")]),
+          ("COSI top score and sums of the highest COSI probabilities",
            [("top_all", "COSI top score"), ("top2_all", "Sum of 2 highest"), ("top3_all", "Sum of 3 highest")]),
-          ("Other COSI scores trade sensitivity for specificity",
-           [("top_abs", "Top score, lead only"), ("lr_cosi", "Logistic regression*")]),
-          (None, [(MINE_COL, "CompBio classifier")])]
+          ("Other COSI-based scores",
+           [("top_abs", "Top score, lead only"), ("lr_cosi", "Logistic regression*")])]
 
 
 def best_panel(ax, L):
@@ -219,8 +223,8 @@ def best_panel(ax, L):
     ax.set_xticks([0.5, 0.6, 0.7, 0.8, 0.9, 1.0])
     ax.spines["bottom"].set_bounds(0.5, 1.0)
     ax.set_xlabel("value at the cutoff", fontsize=7, color=INK)
-    ax.set_title("Every way of using the COSI predictor, each at its best cutoff (chosen on this sample, so\n"
-                 "optimistic), against the CompBio classifier at its pre-set cutoff of 0.5", fontsize=7.5,
+    ax.set_title("CompBio classifier at its pre-set cutoff of 0.5, and the COSI-based scores as a reference,\n"
+                 "each at its best cutoff (chosen on this sample, so optimistic)", fontsize=7.5,
                  color=INK, loc="left", pad=6)
     ax.legend(loc="upper left", bbox_to_anchor=(0.45, -0.24), ncol=3, fontsize=6.5, frameon=False)
     _style(ax)
