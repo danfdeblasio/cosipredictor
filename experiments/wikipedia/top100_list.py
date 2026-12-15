@@ -9,6 +9,15 @@ scored by a model trained on it). Labels:
                   agreed in advance; only id 68 is in the top 50.
     ranks 51-100  an AI assistant proposed each label and the annotator confirmed or changed it (cache review_p3.csv).
 
+Columns added for the review with Nelly:
+
+    est_class     estimated quality class (Stub ... GA) from page size: linear regression on log page bytes, fitted
+                  on the downloaded WikiProject articles of class Stub to GA (quality.py, Problem 2)
+    person_type   living person ("Living people" category), biography (not living) (births/deaths categories) or
+                  not a person
+    cosi_top      the COSI the COSI predictor suggests (its most likely of the 21), with cosi_top_score
+    human_cosi    empty: the COSI a person assigns, to fill in by hand
+
 Only Wikipedia-derived material is written: titles, URLs, Wikipedia short descriptions, scores and labels.
 
     python experiments/wikipedia/top100_list.py            # writes experiments/wikipedia/data/top100_review.csv
@@ -20,6 +29,7 @@ import sys
 import pandas as pd
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import quality  # noqa: E402
 import wikidata as wd  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -52,6 +62,27 @@ def top100_table(pool, key, sheet, p3, n=100, blind_n=50):
               "biography", "cosi_top", "cosi_top_score", "found_in"]]
 
 
+def person_type(categories):
+    if "Living people" in categories:
+        return "living person"
+    if wd.is_bio(categories):
+        return "biography (not living)"
+    return "not a person"
+
+
+def add_review_columns(T, recs, class_model):
+    """Estimated class, person type and an empty human_cosi column. recs: title -> downloaded record."""
+    missing = [t for t in T.title if t not in recs]
+    if missing:
+        raise ValueError(f"no downloaded record for: {missing}")
+    R = [recs[t] for t in T.title]
+    T = T.copy()
+    T.insert(T.columns.get_loc("score") + 1, "est_class", quality.predict_class(class_model, [r["length"] for r in R]))
+    T.insert(T.columns.get_loc("biography") + 1, "person_type", [person_type(r["categories"]) for r in R])
+    T.insert(T.columns.get_loc("cosi_top_score") + 1, "human_cosi", "")
+    return T
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--cache", default=wd.DEFAULT_CACHE)
@@ -62,10 +93,18 @@ def main(argv=None):
                      pd.read_csv(os.path.join(rev, "review_key.csv")),
                      pd.read_csv(os.path.join(rev, "review_sheet.csv")),
                      pd.read_csv(os.path.join(args.cache, "review_p3.csv")))
+    recs = {}
+    for name in ("articles.jsonl", "hidden.jsonl"):
+        for r in wd.read_jsonl(os.path.join(args.cache, name)).values():
+            recs.setdefault(r["title"], r)
+    _, lengths, classes = zip(*quality.labelled_articles(args.cache))
+    T = add_review_columns(T, recs, quality.fit_class_model(lengths, classes))
     T.to_csv(args.out, index=False)
     print(f"Wrote {args.out}")
     print(T.is_compbio.value_counts().to_string())
     print(T.labelled_by.value_counts().to_string())
+    print(T.est_class.value_counts().to_string())
+    print(T.person_type.value_counts().to_string())
 
 
 if __name__ == "__main__":

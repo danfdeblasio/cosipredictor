@@ -662,6 +662,26 @@ def test_top100_table_labels_and_sources():
         tl.top100_table(pool, key, sheet, p3.head(1), n=4, blind_n=2)
 
 
+def test_top100_review_columns():
+    import pandas as pd
+    tl = _load("top100_list")
+    q = _load("quality")
+    model = q.fit_class_model([500, 600, 5000, 6000, 50000, 60000], ["Stub", "Stub", "Start", "Start", "C", "C"])
+    T = pd.DataFrame({"title": ["a", "b"], "score": [0.9, 0.8], "biography": [True, False],
+                      "cosi_top": "X", "cosi_top_score": 0.3})
+    recs = {"a": {"length": 550, "categories": ["Living people"]},
+            "b": {"length": 55000, "categories": ["1950 births", "1999 deaths"]}}
+    T2 = tl.add_review_columns(T, recs, model)
+    assert T2.est_class.tolist() == ["Stub", "C"]
+    assert T2.person_type.tolist() == ["living person", "biography (not living)"]
+    assert T2.human_cosi.tolist() == ["", ""]
+    assert list(T2.columns) == ["title", "score", "est_class", "biography", "person_type", "cosi_top",
+                                "cosi_top_score", "human_cosi"]
+    assert tl.person_type(["Bioinformatics"]) == "not a person"
+    with pytest.raises(ValueError):
+        tl.add_review_columns(T, {"a": recs["a"]}, model)
+
+
 def test_candidate_table_ranks_and_groups():
     import pandas as pd
     cl = _load("candidate_list")
