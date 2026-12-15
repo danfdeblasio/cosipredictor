@@ -514,3 +514,213 @@ def test_build_report_sections_and_privacy(report):
     assert "2026-11-20" in md and "model-16.joblib" in md and "Python 3.12" in md
     assert "44, 46, 62, 68, 79, 96" in md and "21–30" in md
     assert "secret description" not in md  # no article text in the report
+
+
+# --- quality.py (Problem 2) ---------------------------------------------------
+
+@pytest.fixture(scope="module")
+def quality():
+    return _load("quality")
+
+
+def test_quality_predicts_by_page_size(quality):
+    lengths = [1000, 1200, 5000, 6000, 20000, 25000, 90000, 100000]
+    classes = ["Stub", "Stub", "Start", "Start", "C", "C", "B", "B"]
+    m = quality.fit_class_model(lengths, classes)
+    assert quality.predict_class(m, [800, 5500, 22000, 95000]) == ["Stub", "Start", "C", "B"]
+    assert quality.predict_class(m, [0, 10 ** 9]) == ["Stub", "GA"]  # clipped to the scale
+
+
+def test_quality_class_limits_are_increasing(quality):
+    m = quality.fit_class_model([1000, 5000, 20000, 90000], ["Stub", "Start", "C", "B"])
+    limits = list(quality.class_limits(m).values())
+    assert list(quality.class_limits(m)) == ["Stub->Start", "Start->C", "C->B", "B->GA"]
+    assert limits == sorted(limits)
+    assert quality.predict_class(m, [limits[0] - 1, limits[0] + 1]) == ["Stub", "Start"]
+
+
+def test_quality_scores_and_confusion(quality):
+    y, p = [1, 2, 3, 4], [1, 3, 3, 2]
+    assert quality.scores(y, p) == {"exact": 0.5, "within_one": 0.75, "mae": 0.75}
+    cm = quality.confusion(y, p)
+    assert cm[0][0] == 1 and cm[1][2] == 1 and cm[3][1] == 1 and sum(map(sum, cm)) == 4
+
+
+def test_quality_evaluate_reports_every_method(quality):
+    rng = np.random.default_rng(0)
+    classes = [c for c in ["Stub", "Start", "C", "B", "GA"] for _ in range(10)]
+    lengths = [float(np.exp(6 + 1.5 * quality.Q[c] + rng.normal(0, 0.2))) for c in classes]
+    res = quality.evaluate(lengths, classes)
+    assert res["n"] == 50 and set(res["n_by_class"].values()) == {10}
+    assert "Baseline: always Start" in res["methods"] and len(res["methods"]) == 4
+    assert res["methods"]["Linear regression (rounded)"]["exact"] > res["methods"]["Baseline: always Start"]["exact"]
+    assert sum(map(sum, res["confusion"])) == 50
+
+
+# --- expand.py (bigger search) ------------------------------------------------
+
+@pytest.fixture(scope="module")
+def expand():
+    return _load("expand")
+
+
+def test_select_new_filters_known_lists_and_rare_links(expand):
+    deep = {"Gene X": "Category:A", "Known": "Category:A", "List of tools": "Category:A"}
+    links = {"Gene X": 5, "Tool Y": 3, "Rare Z": 2, "Known": 9}
+    new = expand.select_new(deep, links, known={"Known"}, min_links=3)
+    assert set(new) == {"Gene X", "Tool Y"}
+    assert new["Gene X"] == "deep category; linked to 5 collection articles"
+    assert new["Tool Y"] == "linked to 3 collection articles"
+
+
+def test_deep_categories_walks_subcategories_to_max_depth(expand, tmp_path):
+    tree = {"Category:S": ["P1", "Category:D2"], "Category:D2": ["P2", "Category:D3"], "Category:D3": ["P3"]}
+
+    def api(params):
+        out = [{"ns": 14 if m.startswith("Category:") else 0, "title": m} for m in tree.get(params["cmtitle"], [])]
+        return {"query": {"categorymembers": out}}
+
+    (tmp_path / "d2").mkdir()
+    (tmp_path / "d3").mkdir()
+    assert set(expand.deep_categories(str(tmp_path / "d2"), ["Category:S"], api=api, max_depth=2)) == {"P1", "P2"}
+    found = expand.deep_categories(str(tmp_path / "d3"), ["Category:S"], api=api, max_depth=3)
+    assert found == {"P1": "Category:S", "P2": "Category:D2", "P3": "Category:D3"}
+
+
+def test_backlinks_counts_and_follows_continuation(expand, tmp_path):
+    def api(params):
+        if "lhcontinue" not in params:
+            pages = [{"title": "T1", "linkshere": [{"title": "L"}]}, {"title": "T2", "linkshere": [{"title": "L"}]}]
+            return {"query": {"pages": pages}, "continue": {"lhcontinue": "k"}}
+        return {"query": {"pages": [{"title": "T2", "linkshere": [{"title": "M"}]}]}}
+
+    assert expand.backlinks(str(tmp_path), ["T1", "T2"], api=api) == {"L": 2, "M": 1}
+    assert expand.backlinks(str(tmp_path), ["T1", "T2"], api=lambda p: pytest.fail("resumed")) == {"L": 2, "M": 1}
+
+
+def test_training_sets_use_controls_and_pool_negatives(expand):
+    import pandas as pd
+
+    def rec(t):
+        return {"title": t, "query": t, "status": "ok", "text": "x " * 50, "description": "", "categories": []}
+
+    articles = {t: rec(t) for t in ["C1", "C2", "N1", "R1", "E1", "P1", "P2"]}
+    sets = {"near": {"Genetics": ["N1"]}, "random": ["R1"], "easy": ["E1", "C2"]}
+    pool = pd.DataFrame({"title": ["P1", "P2"], "used_as_negative": [True, False]})
+    pos, neg = expand.training_sets({"C1": "B", "C2": "C"}, sets, articles, pool)
+    assert sorted(r["title"] for r in pos) == ["C1", "C2"]
+    assert sorted(r["title"] for r in neg) == ["E1", "N1", "P1", "R1"]
+
+
+def test_saved_step1_classifier_loads():
+    import joblib
+    clf = joblib.load(os.path.join(WIKI_DIR, "models", "step1_classifier.joblib"))
+    p = clf.predict_proba(["Sequence alignment. Bioinformatics method. Sequence alignment compares DNA and protein "
+                           "sequences to find similar regions.", "Mexico City. Capital of Mexico. Mexico City is "
+                                                                 "the capital and largest city of Mexico."])[:, 1]
+    assert p[0] > 0.5 > p[1]
+
+
+# --- labelled_list.py (the 172 positives and 192 negatives) --------------------
+
+def test_best_cutoff_and_confusion():
+    import pandas as pd
+    ll = _load("labelled_list")
+    assert ll.best_cutoff([0, 0, 1, 1], [0.1, 0.2, 0.3, 0.9]) == 0.3
+    T = pd.DataFrame({"label": ["positive (CompBio)", "negative", "negative"],
+                                        "says": [True, True, False]})
+    assert ll.confusion(T, "says") == {"TP": 1, "FN": 0, "FP": 1, "TN": 1}
+
+
+# --- fig_cosi_scores.py --------------------------------------------------------
+
+def test_youden_best_cutoff_and_counts():
+    fig = _load("fig_cosi_scores")
+    y, s = np.array([0, 0, 0, 1, 1, 1]), np.array([0.1, 0.2, 0.6, 0.5, 0.7, 0.9])
+    _, sens, spec, j, best = fig.youden(y, s)
+    assert best == 0.5 and np.allclose(j, sens + spec - 1)
+    m = fig.at_cutoff(y, s, 0.5)
+    assert (m["TP"], m["FN"], m["FP"], m["TN"]) == (3, 0, 1, 2) and m["accuracy"] == 5 / 6
+
+
+# --- top100_list.py (manual review of the top 100) ---------------------------
+
+
+def test_top100_table_labels_and_sources():
+    import pandas as pd
+    tl = _load("top100_list")
+    pool = pd.DataFrame({"title": list("abcde"), "url": "u", "description": "", "score": [0.5, 0.9, 0.8, 0.7, 0.1],
+                         "bio": False, "cosi": "X", "cosi_score": 0.2, "source": "s"})
+    key = pd.DataFrame({"id": [68, 3, 9], "title": ["b", "c", "zz"]})
+    sheet = pd.DataFrame({"id": [68, 3, 9], "is_compbio (yes/no/unsure)": ["unsure", "yes", "no"]})
+    p3 = pd.DataFrame({"title": ["d", "a"], "is_compbio": ["no", "yes"]})
+    T = tl.top100_table(pool, key, sheet, p3, n=4, blind_n=2)
+    assert T.title.tolist() == ["b", "c", "d", "a"]
+    assert T.is_compbio.tolist() == ["unsure", "yes", "no", "yes"]
+    assert T.labelled_by.tolist() == [tl.BLIND_AI, tl.BLIND, tl.CONFIRMED, tl.CONFIRMED]
+    with pytest.raises(ValueError):
+        tl.top100_table(pool, key, sheet, p3.head(1), n=4, blind_n=2)
+
+
+def test_top100_review_columns():
+    import pandas as pd
+    tl = _load("top100_list")
+    q = _load("quality")
+    model = q.fit_class_model([500, 600, 5000, 6000, 50000, 60000], ["Stub", "Stub", "Start", "Start", "C", "C"])
+    T = pd.DataFrame({"title": ["a", "b"], "score": [0.9, 0.8], "biography": [True, False],
+                      "cosi_top": "X", "cosi_top_score": 0.3})
+    recs = {"a": {"length": 550, "categories": ["Living people"]},
+            "b": {"length": 55000, "categories": ["1950 births", "1999 deaths"]}}
+    T2 = tl.add_review_columns(T, recs, model)
+    assert T2.est_class.tolist() == ["Stub", "C"]
+    assert T2.person_type.tolist() == ["living person", "biography (not living)"]
+    assert T2.human_cosi.tolist() == ["", ""]
+    assert list(T2.columns) == ["title", "score", "est_class", "biography", "person_type", "cosi_top",
+                                "cosi_top_score", "human_cosi", "human_note"]
+    T3 = tl.add_review_columns(T, recs, model, {"a": "BOSC; VarI"}, {"b": "note"})
+    assert T3.human_cosi.tolist() == ["BOSC; VarI", ""] and T3.human_note.tolist() == ["", "note"]
+    assert tl.person_type(["Bioinformatics"]) == "not a person"
+    with pytest.raises(ValueError):
+        tl.add_review_columns(T, {"a": recs["a"]}, model)
+
+
+def test_candidate_table_ranks_and_groups():
+    import pandas as pd
+    cl = _load("candidate_list")
+    pool = pd.DataFrame({"title": list("abc"), "url": "u", "description": [None, "d", "e"],
+                         "source": [cl.CORE, "Genetics", "Physics"], "bio": [False, True, False],
+                         "score": [0.2, 0.9, 0.6], "proto": [0.7, 0.1, 0.5], "cosi": "X", "cosi_score": 0.3,
+                         "used_as_negative": [False, False, True]})
+    T = cl.candidate_table(pool)
+    assert T.title.tolist() == ["b", "c", "a"] and T["rank"].tolist() == [1, 2, 3]
+    assert T.my_says_compbio.tolist() == [True, True, False]
+    assert T.group.tolist() == ["related field", "related field", "Bioinformatics/Computational biology"]
+    assert T.description.tolist() == ["d", "e", ""]
+
+
+def test_hideseek_return_hidden_ranks():
+    hs = _load("hideseek")
+    res, scores, ranks = hs.hideseek(*_toy_hide_data(), _FakeCOSI(), n_neg=10, return_hidden=True)
+    assert len(ranks) == res["n_hidden"]
+    assert list(ranks.columns) == ["title", "cls", "bio", "proto", "more", "dan", "proto_score", "more_score",
+                                   "dan_score"]
+    assert ranks[["proto", "more", "dan"]].apply(lambda c: c.between(0, 1).all()).all()
+    assert int(ranks.bio.sum()) == res["bio"]["n"]
+
+
+# --- fig_biographies.py (Figure S2) ------------------------------------------
+
+
+def test_found_at_cutoff_and_blind_counts():
+    import pandas as pd
+    fb = _load("fig_biographies")
+    r = fb.found_at_cutoff(np.array([0.9, 0.1, 0.8, 0.7, 0.2]), np.array([True, True, False, False, False]), 0.5)
+    assert (r["bio_found"], r["n_bio"], r["other_found"], r["n_other"]) == (1, 2, 2, 3)
+    assert r["share_bio"] == 0.5 and 0 <= r["p"] <= 1
+    key = pd.DataFrame({"id": [1, 2, 3], "found_by": ["Dan", "Wikipedia classifier", "Both"],
+                        "bio": [False, True, False]})
+    sheet = pd.DataFrame({"id": [1, 2, 3], "is_compbio (yes/no/unsure)": ["no", "yes", "unsure"]})
+    b = fb.blind_counts(key, sheet)
+    assert b["dan"]["other"] == {"yes": 0, "unsure": 1, "no": 1}
+    assert b["mine"]["bio"] == {"yes": 1, "unsure": 0, "no": 0}
+    assert b["mine"]["other"]["unsure"] == 1

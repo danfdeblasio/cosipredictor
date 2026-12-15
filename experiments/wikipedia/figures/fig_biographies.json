@@ -1,0 +1,148 @@
+{
+ "labelled_scores": {
+  "dan": {
+   "n_bio": 25,
+   "n_other": 147,
+   "median_bio": 0.16153445409736641,
+   "median_other": 0.4568882395524274,
+   "U": 608.0,
+   "p": 9.32652791062365e-08
+  },
+  "mine": {
+   "n_bio": 25,
+   "n_other": 147,
+   "median_bio": 0.695480199183224,
+   "median_other": 0.7430020225308549,
+   "U": 1735.0,
+   "p": 0.6576658630896495
+  }
+ },
+ "labelled_found": {
+  "dan": {
+   "cutoff": 0.20352872533267358,
+   "bio_found": 8,
+   "n_bio": 25,
+   "other_found": 128,
+   "n_other": 147,
+   "share_bio": 0.32,
+   "share_other": 0.8707482993197279,
+   "odds_ratio": 0.06985294117647059,
+   "p": 2.7145825689053336e-08
+  },
+  "mine": {
+   "cutoff": 0.5,
+   "bio_found": 21,
+   "n_bio": 25,
+   "other_found": 123,
+   "n_other": 147,
+   "share_bio": 0.84,
+   "share_other": 0.8367346938775511,
+   "odds_ratio": 1.024390243902439,
+   "p": 1.0
+  }
+ },
+ "hidden_recall": {
+  "mine": {
+   "1": {
+    "bio_found": 41,
+    "n_bio": 266,
+    "other_found": 143,
+    "n_other": 1072,
+    "recall_all": 0.1375186846038864
+   },
+   "5": {
+    "bio_found": 142,
+    "n_bio": 266,
+    "other_found": 526,
+    "n_other": 1072,
+    "recall_all": 0.4992526158445441
+   },
+   "10": {
+    "bio_found": 197,
+    "n_bio": 266,
+    "other_found": 763,
+    "n_other": 1072,
+    "recall_all": 0.7174887892376681
+   }
+  },
+  "dan": {
+   "1": {
+    "bio_found": 0,
+    "n_bio": 266,
+    "other_found": 35,
+    "n_other": 1072,
+    "recall_all": 0.026158445440956652
+   },
+   "5": {
+    "bio_found": 0,
+    "n_bio": 266,
+    "other_found": 150,
+    "n_other": 1072,
+    "recall_all": 0.11210762331838565
+   },
+   "10": {
+    "bio_found": 0,
+    "n_bio": 266,
+    "other_found": 285,
+    "n_other": 1072,
+    "recall_all": 0.21300448430493274
+   }
+  }
+ },
+ "hidden_fisher_top10": {
+  "mine": {
+   "top_pct": 10,
+   "odds_ratio": 1.1562482192717534,
+   "p": 0.36236184170243235
+  },
+  "dan": {
+   "top_pct": 10,
+   "odds_ratio": 0.0,
+   "p": 5.80910651724598e-32
+  }
+ },
+ "hidden_percentile": {
+  "mine": {
+   "n_bio": 266,
+   "n_other": 1072,
+   "median_bio": 0.979761336515513,
+   "median_other": 0.9773747016706444,
+   "U": 149521.5,
+   "p": 0.21823853242680602
+  },
+  "dan": {
+   "n_bio": 266,
+   "n_other": 1072,
+   "median_bio": 0.3558233890214797,
+   "median_other": 0.7870644391408115,
+   "U": 47799.5,
+   "p": 2.360155471030221e-63
+  }
+ },
+ "blind_top50": {
+  "dan": {
+   "bio": {
+    "yes": 0,
+    "unsure": 0,
+    "no": 0
+   },
+   "other": {
+    "yes": 3,
+    "unsure": 3,
+    "no": 44
+   }
+  },
+  "mine": {
+   "bio": {
+    "yes": 17,
+    "unsure": 1,
+    "no": 0
+   },
+   "other": {
+    "yes": 31,
+    "unsure": 1,
+    "no": 0
+   }
+  }
+ }
+}

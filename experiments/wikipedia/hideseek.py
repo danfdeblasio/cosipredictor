@@ -53,7 +53,10 @@ def hidden_and_pool(sets, A, H, hidden_titles, coll):
     return hid, pool
 
 
-def hideseek(sets, A, H, hidden_titles, coll, model, n_neg=3000, seed=wd.SEED):
+def hideseek(sets, A, H, hidden_titles, coll, model, n_neg=3000, seed=wd.SEED, return_hidden=False):
+    """Rank the hidden WikiProject articles inside the pool. With return_hidden, also return one row per hidden
+    article: title, quality class, biography flag, its percentile under each method (proto, more, dan) and
+    its score under each method (proto_score, more_score, dan_score)."""
     lab = labelled(sets, A)
     hid, pool = hidden_and_pool(sets, A, H, hidden_titles, coll)
     src = [sets["source"].get(r["query"], "") for r in pool]
@@ -112,6 +115,10 @@ def hideseek(sets, A, H, hidden_titles, coll, model, n_neg=3000, seed=wd.SEED):
         "bio": [wd.is_bio(r["categories"]) for r in pool], "score": more_p, "proto": sp,
         "cosi": [cosi_classes[i] for i in Pp.argmax(1)], "cosi_score": Pp.max(1),
         "used_as_negative": [i in nf[0] or i in nf[1] for i in range(len(pool))]})
+    if return_hidden:
+        by.insert(0, "title", [r["title"] for r in hid])
+        by["proto_score"], by["more_score"], by["dan_score"] = sh, more_h, Ph.max(1)
+        return res, scores[POOL_COLUMNS], by
     return res, scores[POOL_COLUMNS]
 
 
@@ -127,7 +134,8 @@ def main(argv=None):
     coll = json.load(open(path("cats.json")))["collection"]
     hidden = json.load(open(path("hidden.json")))
     A, H = wd.read_jsonl(path("articles.jsonl")), wd.read_jsonl(path("hidden.jsonl"))
-    res, scores = hideseek(sets, A, H, hidden, coll, joblib.load(args.model))
+    res, scores, ranks = hideseek(sets, A, H, hidden, coll, joblib.load(args.model), return_hidden=True)
+    ranks.to_csv(path("hidden_ranks.csv"), index=False)
     res["model"] = os.path.basename(args.model)
     with open(path("hideseek.json"), "w") as f:
         json.dump(res, f, indent=1)
@@ -135,7 +143,7 @@ def main(argv=None):
     print(f"labelled {res['n_labelled']}, hidden {res['n_hidden']}, pool {res['n_pool']}")
     for name, m in res["methods"].items():
         print(f"AUC {m['auc']:.3f}  top100 {m['hidden_in_top100']:>5}  recall@10% {m['recall_top10pct']:.3f}  {name}")
-    print(f"Wrote {path('hideseek.json')} and {path('pool_scores.csv')}")
+    print(f"Wrote {path('hideseek.json')}, {path('pool_scores.csv')} and {path('hidden_ranks.csv')}")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,365 @@
+title,url,label,group,bio,my_score,my_says_compbio,dan_top_cosi,dan_top_score,dan_says_compbio
+Circular permutation in proteins,https://en.wikipedia.org/wiki/Circular_permutation_in_proteins,positive (CompBio),"CompBio, GA-class",False,0.634,True,3DSIG,0.4097,True
+European Nucleotide Archive,https://en.wikipedia.org/wiki/European_Nucleotide_Archive,positive (CompBio),"CompBio, GA-class",False,0.914,True,BOSC,0.2441,True
+Intelligent Systems for Molecular Biology,https://en.wikipedia.org/wiki/Intelligent_Systems_for_Molecular_Biology,positive (CompBio),"CompBio, GA-class",False,0.711,True,Education,0.5358,True
+Last universal common ancestor,https://en.wikipedia.org/wiki/Last_universal_common_ancestor,positive (CompBio),"CompBio, GA-class",False,0.478,False,EvolCompGen,0.5628,True
+Transcriptomics technologies,https://en.wikipedia.org/wiki/Transcriptomics_technologies,positive (CompBio),"CompBio, GA-class",False,0.849,True,iRNA,0.3676,True
+Hidden Markov model,https://en.wikipedia.org/wiki/Hidden_Markov_model,positive (CompBio),"CompBio, GA-class",False,0.39,False,SysMod,0.2519,True
+Erez Lieberman Aiden,https://en.wikipedia.org/wiki/Erez_Lieberman_Aiden,positive (CompBio),"CompBio, GA-class",True,0.695,True,Education,0.1122,False
+Metagenomics,https://en.wikipedia.org/wiki/Metagenomics,positive (CompBio),"CompBio, GA-class",False,0.823,True,MICROBIOME,0.9627,True
+D'Arcy Wentworth Thompson,https://en.wikipedia.org/wiki/D%27Arcy_Wentworth_Thompson,positive (CompBio),"CompBio, GA-class",True,0.488,False,SysMod,0.0813,False
+Combined DNA Index System,https://en.wikipedia.org/wiki/Combined_DNA_Index_System,positive (CompBio),"CompBio, GA-class",False,0.7,True,HiTSeq,0.2364,True
+Genome-wide association study,https://en.wikipedia.org/wiki/Genome-wide_association_study,positive (CompBio),"CompBio, GA-class",False,0.59,True,VarI,0.9363,True
+Bette Korber,https://en.wikipedia.org/wiki/Bette_Korber,positive (CompBio),"CompBio, GA-class",True,0.888,True,3DSIG,0.0977,False
+High-throughput screening,https://en.wikipedia.org/wiki/High-throughput_screening,positive (CompBio),"CompBio, B-class",False,0.545,True,3DSIG,0.271,True
+1000 Genomes Project,https://en.wikipedia.org/wiki/1000_Genomes_Project,positive (CompBio),"CompBio, B-class",False,0.624,True,VarI,0.4298,True
+Carbohydrate sulfotransferase,https://en.wikipedia.org/wiki/Carbohydrate_sulfotransferase,positive (CompBio),"CompBio, B-class",False,0.333,False,Function,0.2571,True
+Cytoscape,https://en.wikipedia.org/wiki/Cytoscape,positive (CompBio),"CompBio, B-class",False,0.876,True,NetBio,0.5174,True
+Department of Defense Serum Repository,https://en.wikipedia.org/wiki/Department_of_Defense_Serum_Repository,positive (CompBio),"CompBio, B-class",False,0.438,False,TransMed,0.0992,False
+Protein structure prediction,https://en.wikipedia.org/wiki/Protein_structure_prediction,positive (CompBio),"CompBio, B-class",False,0.845,True,3DSIG,0.9949,True
+Brain mapping,https://en.wikipedia.org/wiki/Brain_mapping,positive (CompBio),"CompBio, B-class",False,0.549,True,TransMed,0.1825,False
+Genome size,https://en.wikipedia.org/wiki/Genome_size,positive (CompBio),"CompBio, B-class",False,0.745,True,EvolCompGen,0.598,True
+2R hypothesis,https://en.wikipedia.org/wiki/2R_hypothesis,positive (CompBio),"CompBio, B-class",False,0.599,True,EvolCompGen,0.6977,True
+VCell,https://en.wikipedia.org/wiki/VCell,positive (CompBio),"CompBio, B-class",False,0.638,True,SysMod,0.5127,True
+Sequence logo,https://en.wikipedia.org/wiki/Sequence_logo,positive (CompBio),"CompBio, B-class",False,0.894,True,HiTSeq,0.2072,True
+Multi-state modeling of biomolecules,https://en.wikipedia.org/wiki/Multi-state_modeling_of_biomolecules,positive (CompBio),"CompBio, B-class",False,0.444,False,SysMod,0.7063,True
+Hirschberg's algorithm,https://en.wikipedia.org/wiki/Hirschberg%27s_algorithm,positive (CompBio),"CompBio, B-class",False,0.775,True,HiTSeq,0.4351,True
+Motoo Kimura,https://en.wikipedia.org/wiki/Motoo_Kimura,positive (CompBio),"CompBio, B-class",True,0.52,True,EvolCompGen,0.4844,True
+Environmental DNA,https://en.wikipedia.org/wiki/Environmental_DNA,positive (CompBio),"CompBio, B-class",False,0.705,True,MICROBIOME,0.2646,True
+Cooperative binding,https://en.wikipedia.org/wiki/Cooperative_binding,positive (CompBio),"CompBio, B-class",False,0.469,False,3DSIG,0.6981,True
+Gene Designer,https://en.wikipedia.org/wiki/Gene_Designer,positive (CompBio),"CompBio, B-class",False,0.767,True,BOSC,0.289,True
+DNA sequencing theory,https://en.wikipedia.org/wiki/DNA_sequencing_theory,positive (CompBio),"CompBio, B-class",False,0.853,True,HiTSeq,0.3777,True
+FASTQ format,https://en.wikipedia.org/wiki/FASTQ_format,positive (CompBio),"CompBio, B-class",False,0.793,True,HiTSeq,0.2252,True
+FGED Society,https://en.wikipedia.org/wiki/FGED_Society,positive (CompBio),"CompBio, B-class",False,0.869,True,BOSC,0.485,True
+Protein fragment library,https://en.wikipedia.org/wiki/Protein_fragment_library,positive (CompBio),"CompBio, B-class",False,0.653,True,3DSIG,0.9869,True
+Folding@home,https://en.wikipedia.org/wiki/Folding@home,positive (CompBio),"CompBio, B-class",False,0.776,True,3DSIG,0.2092,True
+Orientations of Proteins in Membranes database,https://en.wikipedia.org/wiki/Orientations_of_Proteins_in_Membranes_database,positive (CompBio),"CompBio, B-class",False,0.708,True,3DSIG,0.9698,True
+Inferring horizontal gene transfer,https://en.wikipedia.org/wiki/Inferring_horizontal_gene_transfer,positive (CompBio),"CompBio, B-class",False,0.778,True,EvolCompGen,0.9435,True
+Models of DNA evolution,https://en.wikipedia.org/wiki/Models_of_DNA_evolution,positive (CompBio),"CompBio, B-class",False,0.842,True,EvolCompGen,0.9424,True
+BioSamples,https://en.wikipedia.org/wiki/BioSamples,positive (CompBio),"CompBio, B-class",False,0.802,True,BOSC,0.3279,True
+Nicolas Rashevsky,https://en.wikipedia.org/wiki/Nicolas_Rashevsky,positive (CompBio),"CompBio, B-class",True,0.511,True,SysMod,0.121,False
+FASTA format,https://en.wikipedia.org/wiki/FASTA_format,positive (CompBio),"CompBio, B-class",False,0.844,True,BOSC,0.362,True
+Biostatistics,https://en.wikipedia.org/wiki/Biostatistics,positive (CompBio),"CompBio, B-class",False,0.575,True,TransMed,0.1013,False
+Lawrence Hunter,https://en.wikipedia.org/wiki/Lawrence_Hunter,positive (CompBio),"CompBio, B-class",True,0.875,True,Education,0.3239,True
+Junk DNA,https://en.wikipedia.org/wiki/Junk_DNA,positive (CompBio),"CompBio, B-class",False,0.829,True,RegSys,0.333,True
+Docking (molecular),https://en.wikipedia.org/wiki/Docking_(molecular),positive (CompBio),"CompBio, B-class",False,0.547,True,3DSIG,0.994,True
+Viral phylodynamics,https://en.wikipedia.org/wiki/Viral_phylodynamics,positive (CompBio),"CompBio, B-class",False,0.334,False,EvolCompGen,0.4663,True
+Genomics,https://en.wikipedia.org/wiki/Genomics,positive (CompBio),"CompBio, B-class",False,0.885,True,EvolCompGen,0.4958,True
+CRISPR,https://en.wikipedia.org/wiki/CRISPR,positive (CompBio),"CompBio, B-class",False,0.72,True,iRNA,0.2362,True
+Molecular clock,https://en.wikipedia.org/wiki/Molecular_clock,positive (CompBio),"CompBio, B-class",False,0.709,True,EvolCompGen,0.5119,True
+NUPACK,https://en.wikipedia.org/wiki/NUPACK,positive (CompBio),"CompBio, B-class",False,0.534,True,3DSIG,0.3035,True
+Network motif,https://en.wikipedia.org/wiki/Network_motif,positive (CompBio),"CompBio, B-class",False,0.488,False,NetBio,0.9517,True
+Leroy Hood,https://en.wikipedia.org/wiki/Leroy_Hood,positive (CompBio),"CompBio, B-class",True,0.81,True,TransMed,0.1615,False
+Ensembl genome database project,https://en.wikipedia.org/wiki/Ensembl_genome_database_project,positive (CompBio),"CompBio, B-class",False,0.943,True,BOSC,0.5616,True
+Andrew Huxley,https://en.wikipedia.org/wiki/Andrew_Huxley,positive (CompBio),"CompBio, C-class",True,0.351,False,TransMed,0.1514,False
+Non-coding DNA,https://en.wikipedia.org/wiki/Non-coding_DNA,positive (CompBio),"CompBio, C-class",False,0.656,True,RegSys,0.5178,True
+Neighbor joining,https://en.wikipedia.org/wiki/Neighbor_joining,positive (CompBio),"CompBio, C-class",False,0.854,True,EvolCompGen,0.7123,True
+Shapiro–Senapathy algorithm,https://en.wikipedia.org/wiki/Shapiro%E2%80%93Senapathy_algorithm,positive (CompBio),"CompBio, C-class",False,0.759,True,iRNA,0.496,True
+Protein–protein interaction,https://en.wikipedia.org/wiki/Protein%E2%80%93protein_interaction,positive (CompBio),"CompBio, C-class",False,0.45,False,3DSIG,0.6324,True
+COSMIC cancer database,https://en.wikipedia.org/wiki/COSMIC_cancer_database,positive (CompBio),"CompBio, C-class",False,0.78,True,TransMed,0.219,True
+Peter L. Antonelli,https://en.wikipedia.org/wiki/Peter_L._Antonelli,positive (CompBio),"CompBio, C-class",True,0.471,False,Education,0.087,False
+UC Santa Cruz Genomics Institute,https://en.wikipedia.org/wiki/UC_Santa_Cruz_Genomics_Institute,positive (CompBio),"CompBio, C-class",False,0.862,True,BioInfo-Core,0.2107,True
+Chris Sander (scientist),https://en.wikipedia.org/wiki/Chris_Sander_(scientist),positive (CompBio),"CompBio, C-class",True,0.732,True,Education,0.1791,False
+Proteome,https://en.wikipedia.org/wiki/Proteome,positive (CompBio),"CompBio, C-class",False,0.469,False,CompMS,0.2535,True
+ViennaRNA Package,https://en.wikipedia.org/wiki/ViennaRNA_Package,positive (CompBio),"CompBio, C-class",False,0.829,True,BOSC,0.6224,True
+Topologically associating domain,https://en.wikipedia.org/wiki/Topologically_associating_domain,positive (CompBio),"CompBio, C-class",False,0.458,False,RegSys,0.7537,True
+Peak calling,https://en.wikipedia.org/wiki/Peak_calling,positive (CompBio),"CompBio, C-class",False,0.764,True,HiTSeq,0.3899,True
+Hilary Finucane,https://en.wikipedia.org/wiki/Hilary_Finucane,positive (CompBio),"CompBio, C-class",True,0.806,True,TransMed,0.1125,False
+Protein subcellular localization prediction,https://en.wikipedia.org/wiki/Protein_subcellular_localization_prediction,positive (CompBio),"CompBio, C-class",False,0.686,True,Function,0.6431,True
+Swiss Institute of Bioinformatics,https://en.wikipedia.org/wiki/Swiss_Institute_of_Bioinformatics,positive (CompBio),"CompBio, C-class",False,0.759,True,Education,0.4089,True
+Yu Shen,https://en.wikipedia.org/wiki/Yu_Shen,positive (CompBio),"CompBio, C-class",True,0.602,True,TransMed,0.3525,True
+Gaussian network model,https://en.wikipedia.org/wiki/Gaussian_network_model,positive (CompBio),"CompBio, C-class",False,0.757,True,3DSIG,0.4569,True
+Ordinal priority approach,https://en.wikipedia.org/wiki/Ordinal_priority_approach,positive (CompBio),"CompBio, C-class",False,0.476,False,MLCSB,0.1461,False
+Bioinformatics,https://en.wikipedia.org/wiki/Bioinformatics,positive (CompBio),"CompBio, C-class",False,0.927,True,Education,0.5804,True
+Polygenic score,https://en.wikipedia.org/wiki/Polygenic_score,positive (CompBio),"CompBio, C-class",False,0.62,True,VarI,0.888,True
+UCSC Genome Browser,https://en.wikipedia.org/wiki/UCSC_Genome_Browser,positive (CompBio),"CompBio, C-class",False,0.905,True,BOSC,0.7004,True
+Systems biology,https://en.wikipedia.org/wiki/Systems_biology,positive (CompBio),"CompBio, C-class",False,0.758,True,SysMod,0.964,True
+Multiomics,https://en.wikipedia.org/wiki/Multiomics,positive (CompBio),"CompBio, C-class",False,0.833,True,SysMod,0.3427,True
+Illumina dye sequencing,https://en.wikipedia.org/wiki/Illumina_dye_sequencing,positive (CompBio),"CompBio, C-class",False,0.817,True,HiTSeq,0.8345,True
+Rosetta@home,https://en.wikipedia.org/wiki/Rosetta@home,positive (CompBio),"CompBio, C-class",False,0.78,True,3DSIG,0.502,True
+Metabolome,https://en.wikipedia.org/wiki/Metabolome,positive (CompBio),"CompBio, C-class",False,0.277,False,CompMS,0.3862,True
+BioRuby,https://en.wikipedia.org/wiki/BioRuby,positive (CompBio),"CompBio, C-class",False,0.949,True,BOSC,0.8726,True
+Narayanaswamy Srinivasan,https://en.wikipedia.org/wiki/Narayanaswamy_Srinivasan,positive (CompBio),"CompBio, C-class",True,0.788,True,3DSIG,0.1684,False
+Maqsudul Alam,https://en.wikipedia.org/wiki/Maqsudul_Alam,positive (CompBio),"CompBio, C-class",True,0.575,True,HiTSeq,0.1883,False
+GENCODE,https://en.wikipedia.org/wiki/GENCODE,positive (CompBio),"CompBio, C-class",False,0.749,True,VarI,0.2073,True
+Genome,https://en.wikipedia.org/wiki/Genome,positive (CompBio),"CompBio, C-class",False,0.884,True,EvolCompGen,0.5464,True
+Biological network,https://en.wikipedia.org/wiki/Biological_network,positive (CompBio),"CompBio, C-class",False,0.492,False,NetBio,0.9128,True
+Geoff Barton (scientist),https://en.wikipedia.org/wiki/Geoff_Barton_(scientist),positive (CompBio),"CompBio, C-class",True,0.939,True,Education,0.2282,True
+Robinson–Foulds metric,https://en.wikipedia.org/wiki/Robinson%E2%80%93Foulds_metric,positive (CompBio),"CompBio, C-class",False,0.535,True,EvolCompGen,0.5578,True
+Charge based boundary element fast multipole method,https://en.wikipedia.org/wiki/Charge_based_boundary_element_fast_multipole_method,positive (CompBio),"CompBio, C-class",False,0.442,False,3DSIG,0.145,False
+Volcano plot (statistics),https://en.wikipedia.org/wiki/Volcano_plot_(statistics),positive (CompBio),"CompBio, C-class",False,0.526,True,BioVis,0.134,False
+Single-cell sequencing,https://en.wikipedia.org/wiki/Single-cell_sequencing,positive (CompBio),"CompBio, C-class",False,0.549,True,HiTSeq,0.5927,True
+Biodiversity informatics,https://en.wikipedia.org/wiki/Biodiversity_informatics,positive (CompBio),"CompBio, C-class",False,0.67,True,BOSC,0.2258,True
+Marginal value theorem,https://en.wikipedia.org/wiki/Marginal_value_theorem,positive (CompBio),"CompBio, C-class",False,0.376,False,MLCSB,0.1467,False
+PLOS Computational Biology,https://en.wikipedia.org/wiki/PLOS_Computational_Biology,positive (CompBio),"CompBio, Start-class",False,0.774,True,Education,0.847,True
+William Pearson (scientist),https://en.wikipedia.org/wiki/William_Pearson_(scientist),positive (CompBio),"CompBio, Start-class",True,0.682,True,BOSC,0.1086,False
+Pavel A. Pevzner,https://en.wikipedia.org/wiki/Pavel_A._Pevzner,positive (CompBio),"CompBio, Start-class",True,0.827,True,CompMS,0.7397,True
+Roderic D. M. Page,https://en.wikipedia.org/wiki/Roderic_D._M._Page,positive (CompBio),"CompBio, Start-class",True,0.6,True,EvolCompGen,0.2907,True
+Genome@home,https://en.wikipedia.org/wiki/Genome@home,positive (CompBio),"CompBio, Start-class",False,0.742,True,BOSC,0.2378,True
+STR analysis,https://en.wikipedia.org/wiki/STR_analysis,positive (CompBio),"CompBio, Start-class",False,0.737,True,HiTSeq,0.4404,True
+Minimum information required in the annotation of models,https://en.wikipedia.org/wiki/Minimum_information_required_in_the_annotation_of_models,positive (CompBio),"CompBio, Start-class",False,0.774,True,SysMod,0.7398,True
+Webtag,https://en.wikipedia.org/wiki/Webtag,positive (CompBio),"CompBio, Start-class",False,0.797,True,BOSC,0.2035,True
+InterMine,https://en.wikipedia.org/wiki/InterMine,positive (CompBio),"CompBio, Start-class",False,0.778,True,BOSC,0.9513,True
+Root mean square deviation of atomic positions,https://en.wikipedia.org/wiki/Root_mean_square_deviation_of_atomic_positions,positive (CompBio),"CompBio, Start-class",False,0.647,True,3DSIG,0.6704,True
+UTOPIA (bioinformatics tools),https://en.wikipedia.org/wiki/UTOPIA_(bioinformatics_tools),positive (CompBio),"CompBio, Start-class",False,0.854,True,BOSC,0.7763,True
+Protein family,https://en.wikipedia.org/wiki/Protein_family,positive (CompBio),"CompBio, Start-class",False,0.719,True,Function,0.7361,True
+Philab Industries,https://en.wikipedia.org/wiki/Philab_Industries,positive (CompBio),"CompBio, Start-class",False,0.458,False,BOSC,0.1977,False
+Nurcan Tunçbağ,https://en.wikipedia.org/wiki/Nurcan_Tun%C3%A7ba%C4%9F,positive (CompBio),"CompBio, Start-class",True,0.641,True,BOSC,0.0976,False
+Entrez,https://en.wikipedia.org/wiki/Entrez,positive (CompBio),"CompBio, Start-class",False,0.779,True,BOSC,0.1295,False
+Ichiro Tsuda,https://en.wikipedia.org/wiki/Ichiro_Tsuda,positive (CompBio),"CompBio, Start-class",True,0.436,False,SysMod,0.174,False
+HUGO Gene Nomenclature Committee,https://en.wikipedia.org/wiki/HUGO_Gene_Nomenclature_Committee,positive (CompBio),"CompBio, Start-class",False,0.616,True,BOSC,0.2088,True
+Adaptive sampling,https://en.wikipedia.org/wiki/Adaptive_sampling,positive (CompBio),"CompBio, Start-class",False,0.446,False,HiTSeq,0.2639,True
+Automated species identification,https://en.wikipedia.org/wiki/Automated_species_identification,positive (CompBio),"CompBio, Start-class",False,0.377,False,MLCSB,0.1775,False
+Darwin Core,https://en.wikipedia.org/wiki/Darwin_Core,positive (CompBio),"CompBio, Start-class",False,0.59,True,BOSC,0.4698,True
+Vertebrate Genome Annotation Project,https://en.wikipedia.org/wiki/Vertebrate_Genome_Annotation_Project,positive (CompBio),"CompBio, Start-class",False,0.919,True,BOSC,0.2277,True
+Structural Classification of Proteins database,https://en.wikipedia.org/wiki/Structural_Classification_of_Proteins_database,positive (CompBio),"CompBio, Start-class",False,0.885,True,3DSIG,0.9143,True
+PROSITE,https://en.wikipedia.org/wiki/PROSITE,positive (CompBio),"CompBio, Start-class",False,0.856,True,3DSIG,0.3148,True
+RAPTOR (software),https://en.wikipedia.org/wiki/RAPTOR_(software),positive (CompBio),"CompBio, Start-class",False,0.79,True,3DSIG,0.6823,True
+Phyloscan,https://en.wikipedia.org/wiki/Phyloscan,positive (CompBio),"CompBio, Start-class",False,0.814,True,BOSC,0.3194,True
+Luay Nakhleh,https://en.wikipedia.org/wiki/Luay_Nakhleh,positive (CompBio),"CompBio, Start-class",True,0.749,True,BOSC,0.0887,False
+Eleazar Eskin,https://en.wikipedia.org/wiki/Eleazar_Eskin,positive (CompBio),"CompBio, Start-class",True,0.917,True,Education,0.2522,True
+Global Infectious Disease Epidemiology Network,https://en.wikipedia.org/wiki/Global_Infectious_Disease_Epidemiology_Network,positive (CompBio),"CompBio, Start-class",False,0.697,True,TransMed,0.4611,True
+Phylogenetic bracketing,https://en.wikipedia.org/wiki/Phylogenetic_bracketing,positive (CompBio),"CompBio, Start-class",False,0.699,True,EvolCompGen,0.9753,True
+Patricia Babbitt,https://en.wikipedia.org/wiki/Patricia_Babbitt,positive (CompBio),"CompBio, Start-class",True,0.588,True,TransMed,0.1415,False
+Proteomics Standards Initiative,https://en.wikipedia.org/wiki/Proteomics_Standards_Initiative,positive (CompBio),"CompBio, Start-class",False,0.594,True,CompMS,0.4668,True
+ProbCons,https://en.wikipedia.org/wiki/ProbCons,positive (CompBio),"CompBio, Start-class",False,0.781,True,BOSC,0.4152,True
+Nussinov algorithm,https://en.wikipedia.org/wiki/Nussinov_algorithm,positive (CompBio),"CompBio, Start-class",False,0.785,True,3DSIG,0.4967,True
+SOLiD sequencing,https://en.wikipedia.org/wiki/SOLiD_sequencing,positive (CompBio),"CompBio, Start-class",False,0.644,True,HiTSeq,0.8593,True
+WHAT IF software,https://en.wikipedia.org/wiki/WHAT_IF_software,positive (CompBio),"CompBio, Start-class",False,0.759,True,3DSIG,0.7057,True
+Autophagy database,https://en.wikipedia.org/wiki/Autophagy_database,positive (CompBio),"CompBio, Start-class",False,0.794,True,BOSC,0.1186,False
+INSACOG,https://en.wikipedia.org/wiki/INSACOG,positive (CompBio),"CompBio, Start-class",False,0.8,True,HiTSeq,0.1729,False
+Jeffrey Skolnick,https://en.wikipedia.org/wiki/Jeffrey_Skolnick,positive (CompBio),"CompBio, Start-class",True,0.883,True,3DSIG,0.3707,True
+PRINTS,https://en.wikipedia.org/wiki/PRINTS,positive (CompBio),"CompBio, Start-class",False,0.903,True,3DSIG,0.3818,True
+ChEMBL,https://en.wikipedia.org/wiki/ChEMBL,positive (CompBio),"CompBio, Start-class",False,0.752,True,BioInfo-Core,0.1024,False
+Molecular Modeling Database,https://en.wikipedia.org/wiki/Molecular_Modeling_Database,positive (CompBio),"CompBio, Stub-class",False,0.857,True,3DSIG,0.8,True
+Tohoku Medical Megabank Project,https://en.wikipedia.org/wiki/Tohoku_Medical_Megabank_Project,positive (CompBio),"CompBio, Stub-class",False,0.558,True,TransMed,0.478,True
+UniPROBE,https://en.wikipedia.org/wiki/UniPROBE,positive (CompBio),"CompBio, Stub-class",False,0.735,True,3DSIG,0.3044,True
+Patrocladogram,https://en.wikipedia.org/wiki/Patrocladogram,positive (CompBio),"CompBio, Stub-class",False,0.753,True,EvolCompGen,0.2284,True
+GeneDx,https://en.wikipedia.org/wiki/GeneDx,positive (CompBio),"CompBio, Stub-class",False,0.643,True,TransMed,0.4248,True
+National Center for Biomedical Ontology,https://en.wikipedia.org/wiki/National_Center_for_Biomedical_Ontology,positive (CompBio),"CompBio, Stub-class",False,0.613,True,BOKR,0.7323,True
+DbDNV,https://en.wikipedia.org/wiki/DbDNV,positive (CompBio),"CompBio, Stub-class",False,0.893,True,EvolCompGen,0.3056,True
+Michael Langston,https://en.wikipedia.org/wiki/Michael_Langston,positive (CompBio),"CompBio, Stub-class",True,0.752,True,MLCSB,0.0999,False
+Variable-order Bayesian network,https://en.wikipedia.org/wiki/Variable-order_Bayesian_network,positive (CompBio),"CompBio, Stub-class",False,0.471,False,NetBio,0.5091,True
+Open protein structure annotation network,https://en.wikipedia.org/wiki/Open_protein_structure_annotation_network,positive (CompBio),"CompBio, Stub-class",False,0.879,True,3DSIG,0.8415,True
+Atlas of UTR Regulatory Activity,https://en.wikipedia.org/wiki/Atlas_of_UTR_Regulatory_Activity,positive (CompBio),"CompBio, Stub-class",False,0.81,True,iRNA,0.5919,True
+Synthetic Gene Database,https://en.wikipedia.org/wiki/Synthetic_Gene_Database,positive (CompBio),"CompBio, Stub-class",False,0.811,True,CAMDA,0.3329,True
+Global Species Database,https://en.wikipedia.org/wiki/Global_Species_Database,positive (CompBio),"CompBio, Stub-class",False,0.64,True,EvolCompGen,0.2139,True
+PRIAM enzyme-specific profiles,https://en.wikipedia.org/wiki/PRIAM_enzyme-specific_profiles,positive (CompBio),"CompBio, Stub-class",False,0.593,True,Function,0.7023,True
+Little b (programming language),https://en.wikipedia.org/wiki/Little_b_(programming_language),positive (CompBio),"CompBio, Stub-class",False,0.557,True,MLCSB,0.3343,True
+BioPHP,https://en.wikipedia.org/wiki/BioPHP,positive (CompBio),"CompBio, Stub-class",False,0.892,True,BOSC,0.8966,True
+Djungelskog (bacteriophage),https://en.wikipedia.org/wiki/Djungelskog_(bacteriophage),positive (CompBio),"CompBio, Stub-class",False,0.228,False,MICROBIOME,0.1901,False
+X-PLOR,https://en.wikipedia.org/wiki/X-PLOR,positive (CompBio),"CompBio, Stub-class",False,0.859,True,3DSIG,0.7569,True
+Metabolic flux analysis,https://en.wikipedia.org/wiki/Metabolic_flux_analysis,positive (CompBio),"CompBio, Stub-class",False,0.703,True,SysMod,0.9639,True
+Clone manager,https://en.wikipedia.org/wiki/Clone_manager,positive (CompBio),"CompBio, Stub-class",False,0.883,True,BOSC,0.2994,True
+NONCODE,https://en.wikipedia.org/wiki/NONCODE,positive (CompBio),"CompBio, Stub-class",False,0.753,True,iRNA,0.6958,True
+ARDB,https://en.wikipedia.org/wiki/ARDB,positive (CompBio),"CompBio, Stub-class",False,0.739,True,CAMDA,0.1271,False
+BioCreative,https://en.wikipedia.org/wiki/BioCreative,positive (CompBio),"CompBio, Stub-class",False,0.671,True,TextMining,0.8048,True
+3did,https://en.wikipedia.org/wiki/3did,positive (CompBio),"CompBio, Stub-class",False,0.855,True,3DSIG,0.7904,True
+Register of Antarctic Marine Species,https://en.wikipedia.org/wiki/Register_of_Antarctic_Marine_Species,positive (CompBio),"CompBio, Stub-class",False,0.708,True,MICROBIOME,0.6296,True
+ProGlycProt,https://en.wikipedia.org/wiki/ProGlycProt,positive (CompBio),"CompBio, Stub-class",False,0.721,True,3DSIG,0.1675,False
+Batch effect,https://en.wikipedia.org/wiki/Batch_effect,positive (CompBio),"CompBio, Stub-class",False,0.686,True,HiTSeq,0.2801,True
+Sequence Ontology,https://en.wikipedia.org/wiki/Sequence_Ontology,positive (CompBio),"CompBio, Stub-class",False,0.796,True,BOKR,0.9987,True
+Dual-flashlight plot,https://en.wikipedia.org/wiki/Dual-flashlight_plot,positive (CompBio),"CompBio, Stub-class",False,0.469,False,MICROBIOME,0.1181,False
+Full-parasites,https://en.wikipedia.org/wiki/Full-parasites,positive (CompBio),"CompBio, Stub-class",False,0.751,True,CAMDA,0.0818,False
+CIBERSORT,https://en.wikipedia.org/wiki/CIBERSORT,positive (CompBio),"CompBio, Stub-class",False,0.759,True,BOSC,0.309,True
+Simple Modular Architecture Research Tool,https://en.wikipedia.org/wiki/Simple_Modular_Architecture_Research_Tool,positive (CompBio),"CompBio, Stub-class",False,0.931,True,BOSC,0.4997,True
+Animal Genome Size Database,https://en.wikipedia.org/wiki/Animal_Genome_Size_Database,positive (CompBio),"CompBio, Stub-class",False,0.854,True,EvolCompGen,0.2266,True
+YASARA,https://en.wikipedia.org/wiki/YASARA,positive (CompBio),"CompBio, Stub-class",False,0.69,True,3DSIG,0.361,True
+Global distance test,https://en.wikipedia.org/wiki/Global_distance_test,positive (CompBio),"CompBio, Stub-class",False,0.743,True,3DSIG,0.7333,True
+Tandem Repeats Database,https://en.wikipedia.org/wiki/Tandem_Repeats_Database,positive (CompBio),"CompBio, Stub-class",False,0.754,True,VarI,0.1586,False
+Yeast Promoter Atlas,https://en.wikipedia.org/wiki/Yeast_Promoter_Atlas,positive (CompBio),"CompBio, Stub-class",False,0.382,False,RegSys,0.2652,True
+StarBase (biological database),https://en.wikipedia.org/wiki/StarBase_(biological_database),positive (CompBio),"CompBio, Stub-class",False,0.897,True,iRNA,0.7016,True
+Journal of Theoretical Biology,https://en.wikipedia.org/wiki/Journal_of_Theoretical_Biology,positive (CompBio),"CompBio, Stub-class",False,0.679,True,Education,0.2399,True
+ConoServer,https://en.wikipedia.org/wiki/ConoServer,positive (CompBio),"CompBio, Stub-class",False,0.467,False,3DSIG,0.2306,True
+Affinity electrophoresis,https://en.wikipedia.org/wiki/Affinity_electrophoresis,negative,Near field: Molecular biology,False,0.658,True,3DSIG,0.8745,True
+Nucleic acid tertiary structure,https://en.wikipedia.org/wiki/Nucleic_acid_tertiary_structure,negative,Near field: Molecular biology,False,0.698,True,3DSIG,0.9131,True
+Transactivation,https://en.wikipedia.org/wiki/Transactivation,negative,Near field: Molecular biology,False,0.532,True,RegSys,0.195,False
+Epigenetic regulation of transposable elements in the plant kingdom,https://en.wikipedia.org/wiki/Epigenetic_regulation_of_transposable_elements_in_the_plant_kingdom,negative,Near field: Molecular biology,False,0.342,False,EvolCompGen,0.494,True
+International Max Planck Research School for Molecular and Cellular Biology,https://en.wikipedia.org/wiki/International_Max_Planck_Research_School_for_Molecular_and_Cellular_Biology,negative,Near field: Molecular biology,False,0.74,True,Education,0.5752,True
+T7 DNA helicase,https://en.wikipedia.org/wiki/T7_DNA_helicase,negative,Near field: Molecular biology,False,0.586,True,3DSIG,0.3006,True
+Emerin,https://en.wikipedia.org/wiki/Emerin,negative,Near field: Molecular biology,False,0.439,False,Function,0.1437,False
+Transrepression,https://en.wikipedia.org/wiki/Transrepression,negative,Near field: Molecular biology,False,0.543,True,3DSIG,0.3713,True
+Lipoblast,https://en.wikipedia.org/wiki/Lipoblast,negative,Near field: Cell biology,False,0.397,False,MLCSB,0.1524,False
+Cell division orientation,https://en.wikipedia.org/wiki/Cell_division_orientation,negative,Near field: Cell biology,False,0.302,False,SysMod,0.324,True
+Pro-gastrin-releasing-peptide,https://en.wikipedia.org/wiki/Pro-gastrin-releasing-peptide,negative,Near field: Cell biology,False,0.289,False,TransMed,0.1684,False
+Decellularization,https://en.wikipedia.org/wiki/Decellularization,negative,Near field: Cell biology,False,0.382,False,TransMed,0.322,True
+Contact guidance,https://en.wikipedia.org/wiki/Contact_guidance,negative,Near field: Cell biology,False,0.293,False,SysMod,0.1817,False
+MecA,https://en.wikipedia.org/wiki/MecA,negative,Near field: Cell biology,False,0.419,False,EvolCompGen,0.1567,False
+Turgor pressure,https://en.wikipedia.org/wiki/Turgor_pressure,negative,Near field: Cell biology,False,0.141,False,SysMod,0.2804,True
+Polyclonal B cell response,https://en.wikipedia.org/wiki/Polyclonal_B_cell_response,negative,Near field: Cell biology,False,0.119,False,CSI,0.7196,True
+Phenocopy,https://en.wikipedia.org/wiki/Phenocopy,negative,Near field: Genetics,False,0.307,False,VarI,0.2801,True
+Exome,https://en.wikipedia.org/wiki/Exome,negative,Near field: Genetics,False,0.705,True,iRNA,0.7466,True
+Tumor mutational burden,https://en.wikipedia.org/wiki/Tumor_mutational_burden,negative,Near field: Genetics,False,0.283,False,TransMed,0.7153,True
+Genetic code,https://en.wikipedia.org/wiki/Genetic_code,negative,Near field: Genetics,False,0.544,True,EvolCompGen,0.2406,True
+Outline of eugenics,https://en.wikipedia.org/wiki/Outline_of_eugenics,negative,Near field: Genetics,False,0.334,False,BOSC,0.2458,True
+Allotype (immunology),https://en.wikipedia.org/wiki/Allotype_(immunology),negative,Near field: Genetics,False,0.394,False,TransMed,0.2976,True
+Diallel cross,https://en.wikipedia.org/wiki/Diallel_cross,negative,Near field: Genetics,False,0.352,False,MLCSB,0.2803,True
+Codon reassignment,https://en.wikipedia.org/wiki/Codon_reassignment,negative,Near field: Genetics,False,0.313,False,3DSIG,0.1813,False
+Assay,https://en.wikipedia.org/wiki/Assay,negative,Near field: Biochemistry,False,0.451,False,TransMed,0.1569,False
+Strep-tag,https://en.wikipedia.org/wiki/Strep-tag,negative,Near field: Biochemistry,False,0.557,True,3DSIG,0.371,True
+Gaseous mediator,https://en.wikipedia.org/wiki/Gaseous_mediator,negative,Near field: Biochemistry,False,0.297,False,SysMod,0.1194,False
+Pharmacology,https://en.wikipedia.org/wiki/Pharmacology,negative,Near field: Biochemistry,False,0.355,False,SysMod,0.3149,True
+Glutaminolysis,https://en.wikipedia.org/wiki/Glutaminolysis,negative,Near field: Biochemistry,False,0.337,False,Function,0.1081,False
+Retromer,https://en.wikipedia.org/wiki/Retromer,negative,Near field: Biochemistry,False,0.403,False,NetBio,0.2846,True
+Agricultural chemistry,https://en.wikipedia.org/wiki/Agricultural_chemistry,negative,Near field: Biochemistry,False,0.227,False,TransMed,0.0793,False
+Matrix metalloproteinase inhibitor,https://en.wikipedia.org/wiki/Matrix_metalloproteinase_inhibitor,negative,Near field: Biochemistry,False,0.461,False,Function,0.148,False
+Potential natural vegetation,https://en.wikipedia.org/wiki/Potential_natural_vegetation,negative,Near field: Ecology,False,0.251,False,TextMining,0.1202,False
+Maternal effect,https://en.wikipedia.org/wiki/Maternal_effect,negative,Near field: Ecology,False,0.266,False,EvolCompGen,0.232,True
+Land consumption,https://en.wikipedia.org/wiki/Land_consumption,negative,Near field: Ecology,False,0.257,False,MICROBIOME,0.1569,False
+Plant cover,https://en.wikipedia.org/wiki/Plant_cover,negative,Near field: Ecology,False,0.354,False,MICROBIOME,0.4987,True
+Massachusetts Division of Ecological Restoration,https://en.wikipedia.org/wiki/Massachusetts_Division_of_Ecological_Restoration,negative,Near field: Ecology,False,0.242,False,MICROBIOME,0.1989,False
+Ecocomposition,https://en.wikipedia.org/wiki/Ecocomposition,negative,Near field: Ecology,False,0.275,False,MICROBIOME,0.0959,False
+Pursuit predation,https://en.wikipedia.org/wiki/Pursuit_predation,negative,Near field: Ecology,False,0.424,False,MICROBIOME,0.1275,False
+Pocosin,https://en.wikipedia.org/wiki/Pocosin,negative,Near field: Ecology,False,0.238,False,MICROBIOME,0.1599,False
+Zodletone Mountain,https://en.wikipedia.org/wiki/Zodletone_Mountain,negative,Near field: Microbiology,False,0.282,False,MICROBIOME,0.1316,False
+Garrod Lecture and Medal,https://en.wikipedia.org/wiki/Garrod_Lecture_and_Medal,negative,Near field: Microbiology,False,0.346,False,TransMed,0.2508,True
+Fermentation theory,https://en.wikipedia.org/wiki/Fermentation_theory,negative,Near field: Microbiology,False,0.32,False,MLCSB,0.0806,False
+Thanatotranscriptome,https://en.wikipedia.org/wiki/Thanatotranscriptome,negative,Near field: Microbiology,False,0.498,False,EvolCompGen,0.1145,False
+Host microbe interactions in Caenorhabditis elegans,https://en.wikipedia.org/wiki/Host_microbe_interactions_in_Caenorhabditis_elegans,negative,Near field: Microbiology,False,0.383,False,MICROBIOME,0.6789,True
+Phage display,https://en.wikipedia.org/wiki/Phage_display,negative,Near field: Microbiology,False,0.711,True,3DSIG,0.3299,True
+Microbiologist,https://en.wikipedia.org/wiki/Microbiologist,negative,Near field: Microbiology,False,0.42,False,BOSC,0.1076,False
+Placental microbiome,https://en.wikipedia.org/wiki/Placental_microbiome,negative,Near field: Microbiology,False,0.364,False,MICROBIOME,0.9164,True
+Stereopsis recovery,https://en.wikipedia.org/wiki/Stereopsis_recovery,negative,Near field: Neuroscience,False,0.304,False,TransMed,0.2209,True
+Genetically encoded voltage indicator,https://en.wikipedia.org/wiki/Genetically_encoded_voltage_indicator,negative,Near field: Neuroscience,False,0.301,False,3DSIG,0.2822,True
+Biological motion,https://en.wikipedia.org/wiki/Biological_motion,negative,Near field: Neuroscience,False,0.366,False,BioVis,0.1602,False
+Representational drift,https://en.wikipedia.org/wiki/Representational_drift,negative,Near field: Neuroscience,False,0.355,False,MLCSB,0.2746,True
+Neuroenhancement,https://en.wikipedia.org/wiki/Neuroenhancement,negative,Near field: Neuroscience,False,0.284,False,TransMed,0.1066,False
+Altered state of consciousness,https://en.wikipedia.org/wiki/Altered_state_of_consciousness,negative,Near field: Neuroscience,False,0.255,False,RegSys,0.1217,False
+False tagging theory,https://en.wikipedia.org/wiki/False_tagging_theory,negative,Near field: Neuroscience,False,0.335,False,RegSys,0.1559,False
+Trion (neural networks),https://en.wikipedia.org/wiki/Trion_(neural_networks),negative,Near field: Neuroscience,False,0.305,False,MLCSB,0.3876,True
+Drug pleiotropy,https://en.wikipedia.org/wiki/Drug_pleiotropy,negative,Near field: Pharmacology,False,0.224,False,TransMed,0.2029,False
+Autopharmacology,https://en.wikipedia.org/wiki/Autopharmacology,negative,Near field: Pharmacology,False,0.354,False,SysMod,0.107,False
+Targeted protein degradation,https://en.wikipedia.org/wiki/Targeted_protein_degradation,negative,Near field: Pharmacology,False,0.359,False,3DSIG,0.4281,True
+Bioassay,https://en.wikipedia.org/wiki/Bioassay,negative,Near field: Pharmacology,False,0.323,False,MICROBIOME,0.1114,False
+Polymer-protein hybrid,https://en.wikipedia.org/wiki/Polymer-protein_hybrid,negative,Near field: Pharmacology,False,0.318,False,3DSIG,0.8498,True
+Drug vectorization,https://en.wikipedia.org/wiki/Drug_vectorization,negative,Near field: Pharmacology,False,0.249,False,TransMed,0.2773,True
+Quantitative systems pharmacology,https://en.wikipedia.org/wiki/Quantitative_systems_pharmacology,negative,Near field: Pharmacology,False,0.664,True,SysMod,0.7056,True
+Additive effect,https://en.wikipedia.org/wiki/Additive_effect,negative,Near field: Pharmacology,False,0.172,False,NetBio,0.1852,False
+Co-stimulation,https://en.wikipedia.org/wiki/Co-stimulation,negative,Near field: Immunology,False,0.15,False,CSI,0.7527,True
+Timeline of immunology,https://en.wikipedia.org/wiki/Timeline_of_immunology,negative,Near field: Immunology,False,0.247,False,CSI,0.8689,True
+Human milk immunity,https://en.wikipedia.org/wiki/Human_milk_immunity,negative,Near field: Immunology,False,0.3,False,CSI,0.5583,True
+Tetraspanin,https://en.wikipedia.org/wiki/Tetraspanin,negative,Near field: Immunology,False,0.416,False,Function,0.3694,True
+Correlates of immunity,https://en.wikipedia.org/wiki/Correlates_of_immunity,negative,Near field: Immunology,False,0.288,False,CSI,0.4628,True
+Dendritic cell,https://en.wikipedia.org/wiki/Dendritic_cell,negative,Near field: Immunology,False,0.153,False,CSI,0.7624,True
+Forssman antigen,https://en.wikipedia.org/wiki/Forssman_antigen,negative,Near field: Immunology,False,0.203,False,CSI,0.9565,True
+Neopterin,https://en.wikipedia.org/wiki/Neopterin,negative,Near field: Immunology,False,0.256,False,CSI,0.3262,True
+Multipolar spindles,https://en.wikipedia.org/wiki/Multipolar_spindles,negative,Near field: Oncology,False,0.261,False,SysMod,0.2185,True
+Solid stress,https://en.wikipedia.org/wiki/Solid_stress,negative,Near field: Oncology,False,0.198,False,SysMod,0.2414,True
+Signs and symptoms of cancer,https://en.wikipedia.org/wiki/Signs_and_symptoms_of_cancer,negative,Near field: Oncology,False,0.276,False,TransMed,0.3369,True
+Cancer survival rates,https://en.wikipedia.org/wiki/Cancer_survival_rates,negative,Near field: Oncology,False,0.288,False,TransMed,0.6983,True
+Pseudoenzyme,https://en.wikipedia.org/wiki/Pseudoenzyme,negative,Near field: Oncology,False,0.443,False,Function,0.4214,True
+Oncology nursing,https://en.wikipedia.org/wiki/Oncology_nursing,negative,Near field: Oncology,False,0.213,False,TransMed,0.6985,True
+Hypervascularity,https://en.wikipedia.org/wiki/Hypervascularity,negative,Near field: Oncology,False,0.281,False,TransMed,0.3561,True
+Personalized onco-genomics,https://en.wikipedia.org/wiki/Personalized_onco-genomics,negative,Near field: Oncology,False,0.532,True,TransMed,0.5309,True
+Methodological advisor,https://en.wikipedia.org/wiki/Methodological_advisor,negative,Near field: Statistics,False,0.532,True,SysMod,0.1736,False
+Moment (statistics),https://en.wikipedia.org/wiki/Moment_(statistics),negative,Near field: Statistics,False,0.265,False,Function,0.1794,False
+Outline of statistics,https://en.wikipedia.org/wiki/Outline_of_statistics,negative,Near field: Statistics,False,0.309,False,BOSC,0.1496,False
+Statistics,https://en.wikipedia.org/wiki/Statistics,negative,Near field: Statistics,False,0.489,False,HiTSeq,0.1442,False
+Statistician,https://en.wikipedia.org/wiki/Statistician,negative,Near field: Statistics,False,0.415,False,BOSC,0.0879,False
+Kenya National Bureau of Statistics,https://en.wikipedia.org/wiki/Kenya_National_Bureau_of_Statistics,negative,Near field: Statistics,False,0.408,False,HiTSeq,0.0986,False
+Relational data mining,https://en.wikipedia.org/wiki/Relational_data_mining,negative,Near field: Machine learning,False,0.381,False,MLCSB,0.6383,True
+Feature scaling,https://en.wikipedia.org/wiki/Feature_scaling,negative,Near field: Machine learning,False,0.645,True,MLCSB,0.2606,True
+Machine Learning and Knowledge Extraction,https://en.wikipedia.org/wiki/Machine_Learning_and_Knowledge_Extraction,negative,Near field: Machine learning,False,0.432,False,MLCSB,0.4233,True
+Symbolic regression,https://en.wikipedia.org/wiki/Symbolic_regression,negative,Near field: Machine learning,False,0.539,True,MLCSB,0.7533,True
+Rule induction,https://en.wikipedia.org/wiki/Rule_induction,negative,Near field: Machine learning,False,0.444,False,MLCSB,0.7189,True
+Prompt engineering,https://en.wikipedia.org/wiki/Prompt_engineering,negative,Near field: Machine learning,False,0.422,False,MLCSB,0.8736,True
+Decision tree pruning,https://en.wikipedia.org/wiki/Decision_tree_pruning,negative,Near field: Machine learning,False,0.531,True,MLCSB,0.5623,True
+The Master Algorithm,https://en.wikipedia.org/wiki/The_Master_Algorithm,negative,Near field: Machine learning,False,0.235,False,MLCSB,0.6526,True
+Transition (computer science),https://en.wikipedia.org/wiki/Transition_(computer_science),negative,Near field: Computer science,False,0.496,False,Education,0.1405,False
+Filter and refine,https://en.wikipedia.org/wiki/Filter_and_refine,negative,Near field: Computer science,False,0.61,True,HiTSeq,0.1771,False
+Computational gastronomy,https://en.wikipedia.org/wiki/Computational_gastronomy,negative,Near field: Computer science,False,0.546,True,3DSIG,0.2928,True
+Peripheral,https://en.wikipedia.org/wiki/Peripheral,negative,Near field: Computer science,False,0.377,False,TransMed,0.0967,False
+Technology transfer in computer science,https://en.wikipedia.org/wiki/Technology_transfer_in_computer_science,negative,Near field: Computer science,False,0.624,True,BOSC,0.4902,True
+Prefetching,https://en.wikipedia.org/wiki/Prefetching,negative,Near field: Computer science,False,0.583,True,BOSC,0.1365,False
+Agnostic (data),https://en.wikipedia.org/wiki/Agnostic_(data),negative,Near field: Computer science,False,0.639,True,BOSC,0.3792,True
+Boolean,https://en.wikipedia.org/wiki/Boolean,negative,Near field: Computer science,False,0.483,False,SysMod,0.7545,True
+Superplasticizer,https://en.wikipedia.org/wiki/Superplasticizer,negative,Near field: Chemistry,False,0.263,False,MLCSB,0.1184,False
+Eutectic system,https://en.wikipedia.org/wiki/Eutectic_system,negative,Near field: Chemistry,False,0.333,False,CompMS,0.0796,False
+Molecule,https://en.wikipedia.org/wiki/Molecule,negative,Near field: Chemistry,False,0.524,True,3DSIG,0.526,True
+Core–shell semiconductor nanocrystal,https://en.wikipedia.org/wiki/Core%E2%80%93shell_semiconductor_nanocrystal,negative,Near field: Chemistry,False,0.363,False,BioInfo-Core,0.466,True
+Electroconductive carbon black,https://en.wikipedia.org/wiki/Electroconductive_carbon_black,negative,Near field: Chemistry,False,0.309,False,TransMed,0.1804,False
+Organoantimony-based Lewis acids,https://en.wikipedia.org/wiki/Organoantimony-based_Lewis_acids,negative,Near field: Chemistry,False,0.428,False,3DSIG,0.1684,False
+Radioanalytical chemistry,https://en.wikipedia.org/wiki/Radioanalytical_chemistry,negative,Near field: Chemistry,False,0.446,False,MLCSB,0.0985,False
+Single-cell nanoencapsulation,https://en.wikipedia.org/wiki/Single-cell_nanoencapsulation,negative,Near field: Chemistry,False,0.352,False,MLCSB,0.2202,True
+Synchronous lateral excitation,https://en.wikipedia.org/wiki/Synchronous_lateral_excitation,negative,Near field: Physics,False,0.306,False,3DSIG,0.1213,False
+HUN-REN Wigner Research Centre for Physics,https://en.wikipedia.org/wiki/HUN-REN_Wigner_Research_Centre_for_Physics,negative,Near field: Physics,False,0.484,False,BOSC,0.2284,True
+AIC Judd Award,https://en.wikipedia.org/wiki/AIC_Judd_Award,negative,Near field: Physics,False,0.515,True,TransMed,0.0921,False
+Nottingham effect,https://en.wikipedia.org/wiki/Nottingham_effect,negative,Near field: Physics,False,0.213,False,VarI,0.2263,True
+Wohlfarth Lectureship,https://en.wikipedia.org/wiki/Wohlfarth_Lectureship,negative,Near field: Physics,False,0.444,False,TransMed,0.0781,False
+Thermal energy,https://en.wikipedia.org/wiki/Thermal_energy,negative,Near field: Physics,False,0.207,False,3DSIG,0.3656,True
+Quasi-isodynamic stellarator,https://en.wikipedia.org/wiki/Quasi-isodynamic_stellarator,negative,Near field: Physics,False,0.402,False,SysMod,0.1466,False
+Shockwave cosmology,https://en.wikipedia.org/wiki/Shockwave_cosmology,negative,Near field: Physics,False,0.252,False,SysMod,0.1472,False
+Yellow brick road (mathematics),https://en.wikipedia.org/wiki/Yellow_brick_road_(mathematics),negative,Near field: Mathematics,False,0.287,False,EvolCompGen,0.0895,False
+Recreational mathematics,https://en.wikipedia.org/wiki/Recreational_mathematics,negative,Near field: Mathematics,False,0.265,False,BOSC,0.0951,False
+Language of mathematics,https://en.wikipedia.org/wiki/Language_of_mathematics,negative,Near field: Mathematics,False,0.255,False,TextMining,0.4821,True
+FrontierMath,https://en.wikipedia.org/wiki/FrontierMath,negative,Near field: Mathematics,False,0.434,False,MLCSB,0.4651,True
+Mathematics,https://en.wikipedia.org/wiki/Mathematics,negative,Near field: Mathematics,False,0.4,False,BOSC,0.138,False
+Vuong's closeness test,https://en.wikipedia.org/wiki/Vuong%27s_closeness_test,negative,Near field: Mathematics,False,0.403,False,VarI,0.1148,False
+Mathematics Anxiety Rating Scale,https://en.wikipedia.org/wiki/Mathematics_Anxiety_Rating_Scale,negative,Near field: Mathematics,False,0.367,False,SysMod,0.1393,False
+Gmina Ślesin,https://en.wikipedia.org/wiki/Gmina_%C5%9Alesin,negative,Random,False,0.169,False,EvolCompGen,0.1174,False
+Yuri Temirkanov,https://en.wikipedia.org/wiki/Yuri_Temirkanov,negative,Random,True,0.233,False,TransMed,0.1045,False
+Bice Lazzari,https://en.wikipedia.org/wiki/Bice_Lazzari,negative,Random,True,0.24,False,BOSC,0.0729,False
+Gamamundo,https://en.wikipedia.org/wiki/Gamamundo,negative,Random,False,0.32,False,EvolCompGen,0.1437,False
+Catholic Church in Haiti,https://en.wikipedia.org/wiki/Catholic_Church_in_Haiti,negative,Random,False,0.236,False,TransMed,0.0943,False
+Laelia Armine Cockburn,https://en.wikipedia.org/wiki/Laelia_Armine_Cockburn,negative,Random,True,0.227,False,TransMed,0.0968,False
+List of Le Chevalier D'Eon characters,https://en.wikipedia.org/wiki/List_of_Le_Chevalier_D%27Eon_characters,negative,Random,False,0.374,False,HiTSeq,0.0765,False
+Bianchini,https://en.wikipedia.org/wiki/Bianchini,negative,Random,False,0.308,False,TextMining,0.2754,True
+Family and Friends Railcard,https://en.wikipedia.org/wiki/Family_and_Friends_Railcard,negative,Random,False,0.4,False,SysMod,0.1367,False
+Pak Suet Sin,https://en.wikipedia.org/wiki/Pak_Suet_Sin,negative,Random,True,0.257,False,HiTSeq,0.1209,False
+Federal Reserve Bank of Richmond Charlotte Branch,https://en.wikipedia.org/wiki/Federal_Reserve_Bank_of_Richmond_Charlotte_Branch,negative,Random,False,0.328,False,3DSIG,0.1187,False
+Rebecca Clough,https://en.wikipedia.org/wiki/Rebecca_Clough,negative,Random,True,0.249,False,TransMed,0.0903,False
+Anichkovs,https://en.wikipedia.org/wiki/Anichkovs,negative,Random,False,0.261,False,EvolCompGen,0.1174,False
+Taesong-guyok,https://en.wikipedia.org/wiki/Taesong-guyok,negative,Random,False,0.233,False,CAMDA,0.0965,False
+"Maligaya, Malaybalay","https://en.wikipedia.org/wiki/Maligaya,_Malaybalay",negative,Random,False,0.195,False,HiTSeq,0.1191,False
+Allen Water Station,https://en.wikipedia.org/wiki/Allen_Water_Station,negative,Random,False,0.3,False,MICROBIOME,0.1401,False
+Jamshed Nusserwanjee Mehta,https://en.wikipedia.org/wiki/Jamshed_Nusserwanjee_Mehta,negative,Random,True,0.287,False,HiTSeq,0.1807,False
+1986 Super League of Malawi,https://en.wikipedia.org/wiki/1986_Super_League_of_Malawi,negative,Random,False,0.198,False,EvolCompGen,0.0798,False
+Yoshitsugu Saitō,https://en.wikipedia.org/wiki/Yoshitsugu_Sait%C5%8D,negative,Random,True,0.232,False,EvolCompGen,0.1131,False
+2003 Houston Bowl,https://en.wikipedia.org/wiki/2003_Houston_Bowl,negative,Random,False,0.204,False,EvolCompGen,0.0923,False
+CrimethInc.,https://en.wikipedia.org/wiki/CrimethInc.,negative,Random,False,0.282,False,BOSC,0.1109,False
+Port Glasgow Athletic Juniors F.C.,https://en.wikipedia.org/wiki/Port_Glasgow_Athletic_Juniors_F.C.,negative,Random,False,0.153,False,VarI,0.1823,False
+Schistophleps major,https://en.wikipedia.org/wiki/Schistophleps_major,negative,Random,False,0.402,False,EvolCompGen,0.363,True
+Battle of Samdhara,https://en.wikipedia.org/wiki/Battle_of_Samdhara,negative,Random,False,0.235,False,EvolCompGen,0.0975,False
+Mathis Desloges,https://en.wikipedia.org/wiki/Mathis_Desloges,negative,Random,True,0.205,False,MLCSB,0.1414,False
+Morilloa,https://en.wikipedia.org/wiki/Morilloa,negative,Random,False,0.259,False,EvolCompGen,0.2367,True
+Dracaena viridiflora,https://en.wikipedia.org/wiki/Dracaena_viridiflora,negative,Random,False,0.331,False,EvolCompGen,0.4771,True
+A Matter of Time (Laufey album),https://en.wikipedia.org/wiki/A_Matter_of_Time_(Laufey_album),negative,Random,False,0.273,False,TransMed,0.1772,False
+Torbjørn Hansen,https://en.wikipedia.org/wiki/Torbj%C3%B8rn_Hansen,negative,Random,True,0.258,False,HiTSeq,0.1611,False
+Tyra Gittens-Spotsville,https://en.wikipedia.org/wiki/Tyra_Gittens-Spotsville,negative,Random,True,0.331,False,HiTSeq,0.0978,False
+Middle River (Iowa),https://en.wikipedia.org/wiki/Middle_River_(Iowa),negative,Random,False,0.131,False,RegSys,0.1029,False
+The Return: A Hasidic Experience,https://en.wikipedia.org/wiki/The_Return:_A_Hasidic_Experience,negative,Random,False,0.344,False,Education,0.1039,False
+Irvinebank School of Arts Hall,https://en.wikipedia.org/wiki/Irvinebank_School_of_Arts_Hall,negative,Random,False,0.285,False,Education,0.3386,True
+1942 Boston College Eagles football team,https://en.wikipedia.org/wiki/1942_Boston_College_Eagles_football_team,negative,Random,False,0.194,False,TransMed,0.1305,False
+Edmund William George,https://en.wikipedia.org/wiki/Edmund_William_George,negative,Random,True,0.258,False,BOSC,0.1107,False
+Annie Ure,https://en.wikipedia.org/wiki/Annie_Ure,negative,Random,True,0.243,False,TransMed,0.095,False
+"Smith Valley, Indiana","https://en.wikipedia.org/wiki/Smith_Valley,_Indiana",negative,Random,False,0.211,False,MICROBIOME,0.1469,False
+Ann McGrath,https://en.wikipedia.org/wiki/Ann_McGrath,negative,Random,True,0.423,False,BOSC,0.0877,False
+Ghada Ayadi,https://en.wikipedia.org/wiki/Ghada_Ayadi,negative,Random,True,0.293,False,Education,0.0903,False
+Bad Man (Buc Fifty album),https://en.wikipedia.org/wiki/Bad_Man_(Buc_Fifty_album),negative,Random,False,0.224,False,TransMed,0.2397,True
+Germania Flugzeugwerke,https://en.wikipedia.org/wiki/Germania_Flugzeugwerke,negative,Random,False,0.316,False,Education,0.0744,False
+1987–88 Iowa State Cyclones men's basketball team,https://en.wikipedia.org/wiki/1987%E2%80%9388_Iowa_State_Cyclones_men%27s_basketball_team,negative,Random,False,0.266,False,TransMed,0.1318,False
+The boy Jones,https://en.wikipedia.org/wiki/The_boy_Jones,negative,Random,True,0.273,False,EvolCompGen,0.0962,False
+Hayriye-Melech Xhundj,https://en.wikipedia.org/wiki/Hayriye-Melech_Xhundj,negative,Random,True,0.294,False,TransMed,0.1364,False
+Funhouse (Pink album),https://en.wikipedia.org/wiki/Funhouse_(Pink_album),negative,Random,False,0.15,False,TransMed,0.1661,False
+Flagellopantopus,https://en.wikipedia.org/wiki/Flagellopantopus,negative,Random,False,0.31,False,EvolCompGen,0.2013,False
+Charenton station,https://en.wikipedia.org/wiki/Charenton_station,negative,Random,False,0.241,False,HiTSeq,0.0782,False
+Dorothy F. Schmidt College of Arts and Letters,https://en.wikipedia.org/wiki/Dorothy_F._Schmidt_College_of_Arts_and_Letters,negative,Random,False,0.343,False,RegSys,0.0997,False
+Australia national speedway team,https://en.wikipedia.org/wiki/Australia_national_speedway_team,negative,Random,False,0.214,False,BioInfo-Core,0.1677,False
+Nashville International Airport,https://en.wikipedia.org/wiki/Nashville_International_Airport,negative,Random,False,0.269,False,TransMed,0.1269,False
+Elachista hookeri,https://en.wikipedia.org/wiki/Elachista_hookeri,negative,Random,False,0.336,False,EvolCompGen,0.3444,True
+Camryn Miller,https://en.wikipedia.org/wiki/Camryn_Miller,negative,Random,True,0.26,False,TransMed,0.1019,False
+Hugo Silveira,https://en.wikipedia.org/wiki/Hugo_Silveira,negative,Random,True,0.272,False,TransMed,0.0817,False
+Red Tag (artificial fly),https://en.wikipedia.org/wiki/Red_Tag_(artificial_fly),negative,Random,False,0.243,False,iRNA,0.0939,False
+M. Anwarul Islam,https://en.wikipedia.org/wiki/M._Anwarul_Islam,negative,Random,True,0.25,False,HiTSeq,0.1428,False
+Swedish conflicts with the Teutonic Order (1472–1488),https://en.wikipedia.org/wiki/Swedish_conflicts_with_the_Teutonic_Order_(1472%E2%80%931488),negative,Random,False,0.299,False,3DSIG,0.1116,False
+Japan at the 1984 Winter Paralympics,https://en.wikipedia.org/wiki/Japan_at_the_1984_Winter_Paralympics,negative,Random,False,0.337,False,TransMed,0.1025,False
+Mexico City,https://en.wikipedia.org/wiki/Mexico_City,negative,Lonnie examples,False,0.172,False,CAMDA,0.0935,False
+Nice,https://en.wikipedia.org/wiki/Nice,negative,Lonnie examples,False,0.168,False,TransMed,0.1421,False
+Edinburgh,https://en.wikipedia.org/wiki/Edinburgh,negative,Lonnie examples,False,0.184,False,EvolCompGen,0.1044,False
+"Athens, Ohio","https://en.wikipedia.org/wiki/Athens,_Ohio",negative,Lonnie examples,False,0.34,False,Education,0.1092,False
+Frida Kahlo,https://en.wikipedia.org/wiki/Frida_Kahlo,negative,Lonnie examples,True,0.204,False,TransMed,0.1407,False
+Airport,https://en.wikipedia.org/wiki/Airport,negative,Lonnie examples,False,0.252,False,3DSIG,0.1067,False
+Airplane,https://en.wikipedia.org/wiki/Airplane,negative,Lonnie examples,False,0.293,False,TransMed,0.1185,False
+Mother,https://en.wikipedia.org/wiki/Mother,negative,Lonnie examples,False,0.205,False,EvolCompGen,0.1,False
+Father,https://en.wikipedia.org/wiki/Father,negative,Lonnie examples,False,0.208,False,Function,0.1185,False
+Food,https://en.wikipedia.org/wiki/Food,negative,Lonnie examples,False,0.299,False,EvolCompGen,0.1106,False

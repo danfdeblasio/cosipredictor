@@ -1,0 +1,365 @@
+title,url,set,y,bio,top_all,top_notitle,var_all,top2_all,neg_ent_all,top3_all,lr_cosi,top_abs,lr_text
+Circular permutation in proteins,https://en.wikipedia.org/wiki/Circular_permutation_in_proteins,CompBio,1,False,0.4097,0.2845,0.0078,0.5539,-2.1568,0.6732,0.6372,0.2241,0.6337
+European Nucleotide Archive,https://en.wikipedia.org/wiki/European_Nucleotide_Archive,CompBio,1,False,0.2441,0.2395,0.0031,0.4027,-2.589,0.4986,0.6171,0.106,0.914
+Intelligent Systems for Molecular Biology,https://en.wikipedia.org/wiki/Intelligent_Systems_for_Molecular_Biology,CompBio,1,False,0.5358,0.3973,0.0129,0.679,-1.791,0.7595,0.5016,0.1567,0.7112
+Last universal common ancestor,https://en.wikipedia.org/wiki/Last_universal_common_ancestor,CompBio,1,False,0.5628,0.6526,0.0135,0.6273,-1.8907,0.6892,0.6488,0.2873,0.4775
+Transcriptomics technologies,https://en.wikipedia.org/wiki/Transcriptomics_technologies,CompBio,1,False,0.3676,0.2599,0.0068,0.5682,-2.2168,0.6484,0.5121,0.247,0.8493
+Hidden Markov model,https://en.wikipedia.org/wiki/Hidden_Markov_model,CompBio,1,False,0.2519,0.2063,0.0044,0.475,-2.4083,0.5867,0.4697,0.1134,0.3905
+Erez Lieberman Aiden,https://en.wikipedia.org/wiki/Erez_Lieberman_Aiden,CompBio,1,True,0.1122,0.1122,0.0007,0.2075,-2.9096,0.2939,0.5672,0.1103,0.6955
+Metagenomics,https://en.wikipedia.org/wiki/Metagenomics,CompBio,1,False,0.9627,0.8394,0.0419,0.9726,-0.2459,0.9812,0.2621,0.6219,0.8231
+D'Arcy Wentworth Thompson,https://en.wikipedia.org/wiki/D%27Arcy_Wentworth_Thompson,CompBio,1,True,0.0813,0.0813,0.0004,0.1596,-2.9607,0.236,0.542,0.085,0.4883
+Combined DNA Index System,https://en.wikipedia.org/wiki/Combined_DNA_Index_System,CompBio,1,False,0.2364,0.1195,0.003,0.4087,-2.5921,0.4786,0.4629,0.1197,0.6995
+Genome-wide association study,https://en.wikipedia.org/wiki/Genome-wide_association_study,CompBio,1,False,0.9363,0.886,0.0395,0.9524,-0.3805,0.9661,0.5665,0.7558,0.5895
+Bette Korber,https://en.wikipedia.org/wiki/Bette_Korber,CompBio,1,True,0.0977,0.0977,0.0006,0.1867,-2.9215,0.2693,0.588,0.0894,0.8876
+High-throughput screening,https://en.wikipedia.org/wiki/High-throughput_screening,CompBio,1,False,0.271,0.2926,0.0041,0.4668,-2.4437,0.5355,0.4123,0.1094,0.5454
+1000 Genomes Project,https://en.wikipedia.org/wiki/1000_Genomes_Project,CompBio,1,False,0.4298,0.3912,0.0126,0.7768,-1.6251,0.8381,0.6004,0.1428,0.6241
+Carbohydrate sulfotransferase,https://en.wikipedia.org/wiki/Carbohydrate_sulfotransferase,CompBio,1,False,0.2571,0.2102,0.0028,0.3699,-2.653,0.444,0.4273,0.1603,0.3328
+Cytoscape,https://en.wikipedia.org/wiki/Cytoscape,CompBio,1,False,0.5174,0.5733,0.0143,0.796,-1.5997,0.82,0.5753,0.3666,0.8758
+Department of Defense Serum Repository,https://en.wikipedia.org/wiki/Department_of_Defense_Serum_Repository,CompBio,1,False,0.0992,0.1233,0.0004,0.1877,-2.9598,0.2664,0.4457,0.1311,0.4383
+Protein structure prediction,https://en.wikipedia.org/wiki/Protein_structure_prediction,CompBio,1,False,0.9949,0.8526,0.0449,0.9976,-0.0418,0.9982,0.6811,0.4063,0.8448
+Brain mapping,https://en.wikipedia.org/wiki/Brain_mapping,CompBio,1,False,0.1825,0.1308,0.0023,0.3364,-2.6259,0.4362,0.3481,0.1053,0.5491
+Genome size,https://en.wikipedia.org/wiki/Genome_size,CompBio,1,False,0.598,0.5061,0.0168,0.7726,-1.3825,0.8591,0.6,0.2184,0.7454
+2R hypothesis,https://en.wikipedia.org/wiki/2R_hypothesis,CompBio,1,False,0.6977,0.7321,0.0212,0.7393,-1.4602,0.7704,0.6289,0.2533,0.599
+VCell,https://en.wikipedia.org/wiki/VCell,CompBio,1,False,0.5127,0.5127,0.0152,0.8308,-1.4888,0.8475,0.5855,0.284,0.638
+Sequence logo,https://en.wikipedia.org/wiki/Sequence_logo,CompBio,1,False,0.2072,0.1731,0.0024,0.3333,-2.5945,0.4345,0.5008,0.1477,0.8938
+Multi-state modeling of biomolecules,https://en.wikipedia.org/wiki/Multi-state_modeling_of_biomolecules,CompBio,1,False,0.7063,0.4206,0.0218,0.7462,-1.4047,0.7859,0.4128,0.2635,0.444
+Hirschberg's algorithm,https://en.wikipedia.org/wiki/Hirschberg%27s_algorithm,CompBio,1,False,0.4351,0.3311,0.008,0.5204,-2.1884,0.5904,0.5576,0.1398,0.7755
+Motoo Kimura,https://en.wikipedia.org/wiki/Motoo_Kimura,CompBio,1,True,0.4844,0.4844,0.0099,0.5792,-2.1069,0.6342,0.6356,0.2615,0.5202
+Environmental DNA,https://en.wikipedia.org/wiki/Environmental_DNA,CompBio,1,False,0.2646,0.2079,0.0036,0.4157,-2.4823,0.4958,0.5174,0.2036,0.7053
+Cooperative binding,https://en.wikipedia.org/wiki/Cooperative_binding,CompBio,1,False,0.6981,0.6596,0.022,0.8379,-1.2499,0.8698,0.6191,0.3675,0.4693
+Gene Designer,https://en.wikipedia.org/wiki/Gene_Designer,CompBio,1,False,0.289,0.3278,0.0039,0.422,-2.4806,0.5126,0.5293,0.1304,0.7675
+DNA sequencing theory,https://en.wikipedia.org/wiki/DNA_sequencing_theory,CompBio,1,False,0.3777,0.3198,0.0068,0.5531,-2.2202,0.6137,0.5307,0.1516,0.8534
+FASTQ format,https://en.wikipedia.org/wiki/FASTQ_format,CompBio,1,False,0.2252,0.224,0.0032,0.439,-2.5988,0.49,0.5618,0.1473,0.793
+FGED Society,https://en.wikipedia.org/wiki/FGED_Society,CompBio,1,False,0.485,0.485,0.0098,0.5555,-2.1582,0.6087,0.7119,0.1281,0.8689
+Protein fragment library,https://en.wikipedia.org/wiki/Protein_fragment_library,CompBio,1,False,0.9869,0.9247,0.0441,0.9902,-0.1035,0.992,0.6439,0.4483,0.6532
+Folding@home,https://en.wikipedia.org/wiki/Folding@home,CompBio,1,False,0.2092,0.2597,0.0037,0.4117,-2.4632,0.5746,0.6107,0.1699,0.7758
+Orientations of Proteins in Membranes database,https://en.wikipedia.org/wiki/Orientations_of_Proteins_in_Membranes_database,CompBio,1,False,0.9698,0.9143,0.0425,0.9849,-0.1945,0.9883,0.7486,0.6928,0.7081
+Inferring horizontal gene transfer,https://en.wikipedia.org/wiki/Inferring_horizontal_gene_transfer,CompBio,1,False,0.9435,0.6837,0.0401,0.9496,-0.3761,0.9552,0.7016,0.7464,0.7778
+Models of DNA evolution,https://en.wikipedia.org/wiki/Models_of_DNA_evolution,CompBio,1,False,0.9424,0.7875,0.0401,0.9586,-0.3433,0.9707,0.6833,0.7296,0.8415
+BioSamples,https://en.wikipedia.org/wiki/BioSamples,CompBio,1,False,0.3279,0.3279,0.0042,0.387,-2.5705,0.4422,0.6134,0.1449,0.8022
+Nicolas Rashevsky,https://en.wikipedia.org/wiki/Nicolas_Rashevsky,CompBio,1,True,0.121,0.121,0.0006,0.1977,-2.9257,0.273,0.5274,0.1253,0.511
+FASTA format,https://en.wikipedia.org/wiki/FASTA_format,CompBio,1,False,0.362,0.2354,0.006,0.5159,-2.3314,0.5966,0.6671,0.1593,0.844
+Biostatistics,https://en.wikipedia.org/wiki/Biostatistics,CompBio,1,False,0.1013,0.1013,0.0004,0.1824,-2.9597,0.261,0.3421,0.0937,0.5751
+Lawrence Hunter,https://en.wikipedia.org/wiki/Lawrence_Hunter,CompBio,1,True,0.3239,0.3239,0.0045,0.4539,-2.5055,0.5135,0.6246,0.1803,0.8749
+Junk DNA,https://en.wikipedia.org/wiki/Junk_DNA,CompBio,1,False,0.333,0.3171,0.0083,0.6271,-1.8924,0.7485,0.5202,0.3496,0.8287
+Docking (molecular),https://en.wikipedia.org/wiki/Docking_(molecular),CompBio,1,False,0.994,0.943,0.0448,0.9953,-0.0508,0.9965,0.7221,0.6269,0.5471
+Viral phylodynamics,https://en.wikipedia.org/wiki/Viral_phylodynamics,CompBio,1,False,0.4663,0.4216,0.0096,0.5811,-2.0501,0.688,0.6456,0.3187,0.3343
+Genomics,https://en.wikipedia.org/wiki/Genomics,CompBio,1,False,0.4958,0.2754,0.011,0.6289,-1.9229,0.7097,0.5866,0.1246,0.8849
+CRISPR,https://en.wikipedia.org/wiki/CRISPR,CompBio,1,False,0.2362,0.2788,0.0051,0.4715,-2.2531,0.6533,0.5842,0.1604,0.7199
+Molecular clock,https://en.wikipedia.org/wiki/Molecular_clock,CompBio,1,False,0.5119,0.6007,0.0126,0.7071,-1.7433,0.7944,0.5518,0.1622,0.7088
+NUPACK,https://en.wikipedia.org/wiki/NUPACK,CompBio,1,False,0.3035,0.3035,0.0048,0.4637,-2.3888,0.6022,0.5714,0.1961,0.5335
+Network motif,https://en.wikipedia.org/wiki/Network_motif,CompBio,1,False,0.9517,0.6102,0.0409,0.9757,-0.29,0.9815,0.3072,0.3067,0.4876
+Leroy Hood,https://en.wikipedia.org/wiki/Leroy_Hood,CompBio,1,True,0.1615,0.1615,0.0015,0.2857,-2.7841,0.3869,0.5818,0.099,0.8096
+Ensembl genome database project,https://en.wikipedia.org/wiki/Ensembl_genome_database_project,CompBio,1,False,0.5616,0.3822,0.0135,0.6153,-1.8811,0.6655,0.7349,0.1574,0.9427
+Andrew Huxley,https://en.wikipedia.org/wiki/Andrew_Huxley,CompBio,1,True,0.1514,0.1514,0.001,0.2577,-2.8578,0.3418,0.566,0.0931,0.3506
+Non-coding DNA,https://en.wikipedia.org/wiki/Non-coding_DNA,CompBio,1,False,0.5178,0.3709,0.0151,0.8178,-1.3976,0.8662,0.4374,0.2739,0.6561
+Neighbor joining,https://en.wikipedia.org/wiki/Neighbor_joining,CompBio,1,False,0.7123,0.6049,0.0222,0.7566,-1.3904,0.7882,0.5961,0.4703,0.8543
+Shapiro–Senapathy algorithm,https://en.wikipedia.org/wiki/Shapiro%E2%80%93Senapathy_algorithm,CompBio,1,False,0.496,0.5956,0.0112,0.6571,-1.9114,0.7167,0.414,0.1559,0.7593
+Protein–protein interaction,https://en.wikipedia.org/wiki/Protein%E2%80%93protein_interaction,CompBio,1,False,0.6324,0.4718,0.0224,0.9762,-0.7959,0.9837,0.6337,0.2557,0.4501
+COSMIC cancer database,https://en.wikipedia.org/wiki/COSMIC_cancer_database,CompBio,1,False,0.219,0.1795,0.0029,0.3942,-2.5742,0.4965,0.4,0.1328,0.7803
+Peter L. Antonelli,https://en.wikipedia.org/wiki/Peter_L._Antonelli,CompBio,1,True,0.087,0.087,0.0004,0.1675,-2.9602,0.2453,0.4845,0.0831,0.4715
+UC Santa Cruz Genomics Institute,https://en.wikipedia.org/wiki/UC_Santa_Cruz_Genomics_Institute,CompBio,1,False,0.2107,0.265,0.0037,0.4183,-2.4373,0.5628,0.5496,0.2139,0.862
+Chris Sander (scientist),https://en.wikipedia.org/wiki/Chris_Sander_(scientist),CompBio,1,True,0.1791,0.1791,0.0012,0.2713,-2.8499,0.3433,0.4679,0.1023,0.7324
+Proteome,https://en.wikipedia.org/wiki/Proteome,CompBio,1,False,0.2535,0.1427,0.0041,0.4717,-2.4332,0.541,0.3316,0.0951,0.4691
+ViennaRNA Package,https://en.wikipedia.org/wiki/ViennaRNA_Package,CompBio,1,False,0.6224,0.5583,0.0169,0.6893,-1.6442,0.7503,0.782,0.4169,0.8291
+Topologically associating domain,https://en.wikipedia.org/wiki/Topologically_associating_domain,CompBio,1,False,0.7537,0.5308,0.0252,0.8192,-1.1392,0.882,0.414,0.4556,0.4581
+Peak calling,https://en.wikipedia.org/wiki/Peak_calling,CompBio,1,False,0.3899,0.2528,0.0067,0.522,-2.2691,0.5958,0.5043,0.2956,0.7635
+Hilary Finucane,https://en.wikipedia.org/wiki/Hilary_Finucane,CompBio,1,True,0.1125,0.1125,0.0008,0.2136,-2.8748,0.309,0.5007,0.1329,0.806
+Protein subcellular localization prediction,https://en.wikipedia.org/wiki/Protein_subcellular_localization_prediction,CompBio,1,False,0.6431,0.359,0.0184,0.7348,-1.4795,0.825,0.3744,0.2889,0.6856
+Swiss Institute of Bioinformatics,https://en.wikipedia.org/wiki/Swiss_Institute_of_Bioinformatics,CompBio,1,False,0.4089,0.3785,0.0125,0.7029,-1.3975,0.9409,0.5983,0.2771,0.7586
+Yu Shen,https://en.wikipedia.org/wiki/Yu_Shen,CompBio,1,True,0.3525,0.3525,0.0048,0.4106,-2.5546,0.467,0.2933,0.2907,0.6022
+Gaussian network model,https://en.wikipedia.org/wiki/Gaussian_network_model,CompBio,1,False,0.4569,0.7312,0.0159,0.869,-1.2801,0.9205,0.6127,0.5444,0.7572
+Ordinal priority approach,https://en.wikipedia.org/wiki/Ordinal_priority_approach,CompBio,1,False,0.1461,0.1503,0.0014,0.2676,-2.7825,0.37,0.2287,0.1169,0.4755
+Bioinformatics,https://en.wikipedia.org/wiki/Bioinformatics,CompBio,1,False,0.5804,0.1625,0.0168,0.7828,-1.2927,0.9281,0.6144,0.127,0.927
+Polygenic score,https://en.wikipedia.org/wiki/Polygenic_score,CompBio,1,False,0.888,0.7598,0.0354,0.9254,-0.6155,0.9438,0.5015,0.5899,0.62
+UCSC Genome Browser,https://en.wikipedia.org/wiki/UCSC_Genome_Browser,CompBio,1,False,0.7004,0.687,0.0217,0.771,-1.3371,0.8372,0.8254,0.3785,0.9051
+Systems biology,https://en.wikipedia.org/wiki/Systems_biology,CompBio,1,False,0.964,0.9089,0.042,0.9858,-0.2126,0.9892,0.4743,0.3958,0.7584
+Multiomics,https://en.wikipedia.org/wiki/Multiomics,CompBio,1,False,0.3427,0.3491,0.0066,0.5282,-2.1646,0.6957,0.3493,0.1145,0.8332
+Illumina dye sequencing,https://en.wikipedia.org/wiki/Illumina_dye_sequencing,CompBio,1,False,0.8345,0.5303,0.031,0.8576,-0.9049,0.8764,0.5907,0.2001,0.8173
+Rosetta@home,https://en.wikipedia.org/wiki/Rosetta@home,CompBio,1,False,0.502,0.5972,0.0116,0.6654,-1.838,0.7496,0.6974,0.3272,0.7803
+Metabolome,https://en.wikipedia.org/wiki/Metabolome,CompBio,1,False,0.3862,0.2156,0.0071,0.5664,-2.2274,0.6271,0.3979,0.0856,0.2767
+BioRuby,https://en.wikipedia.org/wiki/BioRuby,CompBio,1,False,0.8726,0.8726,0.0341,0.8928,-0.7238,0.9124,0.8805,0.5868,0.9486
+Narayanaswamy Srinivasan,https://en.wikipedia.org/wiki/Narayanaswamy_Srinivasan,CompBio,1,True,0.1684,0.1684,0.0014,0.2876,-2.8033,0.3831,0.69,0.1124,0.7877
+Maqsudul Alam,https://en.wikipedia.org/wiki/Maqsudul_Alam,CompBio,1,True,0.1883,0.1883,0.0017,0.3204,-2.7669,0.4048,0.5786,0.1478,0.5746
+GENCODE,https://en.wikipedia.org/wiki/GENCODE,CompBio,1,False,0.2073,0.2073,0.0024,0.3523,-2.6528,0.474,0.5336,0.1455,0.7485
+Genome,https://en.wikipedia.org/wiki/Genome,CompBio,1,False,0.5464,0.5537,0.0149,0.7386,-1.3924,0.8855,0.6599,0.3776,0.884
+Biological network,https://en.wikipedia.org/wiki/Biological_network,CompBio,1,False,0.9128,0.7011,0.0376,0.975,-0.4053,0.9825,0.2908,0.4419,0.4918
+Geoff Barton (scientist),https://en.wikipedia.org/wiki/Geoff_Barton_(scientist),CompBio,1,True,0.2282,0.2282,0.0023,0.3435,-2.7032,0.4276,0.646,0.189,0.9393
+Robinson–Foulds metric,https://en.wikipedia.org/wiki/Robinson%E2%80%93Foulds_metric,CompBio,1,False,0.5578,0.397,0.0133,0.6235,-1.9116,0.6857,0.6999,0.4217,0.5347
+Charge based boundary element fast multipole method,https://en.wikipedia.org/wiki/Charge_based_boundary_element_fast_multipole_method,CompBio,1,False,0.145,0.1838,0.0012,0.2728,-2.8046,0.3615,0.4581,0.0805,0.4417
+Volcano plot (statistics),https://en.wikipedia.org/wiki/Volcano_plot_(statistics),CompBio,1,False,0.134,0.1459,0.001,0.2215,-2.8405,0.3081,0.473,0.0914,0.5264
+Single-cell sequencing,https://en.wikipedia.org/wiki/Single-cell_sequencing,CompBio,1,False,0.5927,0.2891,0.0164,0.7506,-1.4453,0.8622,0.4809,0.2039,0.5488
+Biodiversity informatics,https://en.wikipedia.org/wiki/Biodiversity_informatics,CompBio,1,False,0.2258,0.1757,0.0023,0.3476,-2.6864,0.4402,0.4855,0.0934,0.6697
+Marginal value theorem,https://en.wikipedia.org/wiki/Marginal_value_theorem,CompBio,1,False,0.1467,0.1528,0.0013,0.2754,-2.8078,0.3948,0.3878,0.1013,0.3759
+PLOS Computational Biology,https://en.wikipedia.org/wiki/PLOS_Computational_Biology,CompBio,1,False,0.847,0.3288,0.0321,0.9087,-0.7777,0.9248,0.3962,0.1674,0.7738
+William Pearson (scientist),https://en.wikipedia.org/wiki/William_Pearson_(scientist),CompBio,1,True,0.1086,0.1086,0.0005,0.1957,-2.94,0.267,0.5188,0.1132,0.6824
+Pavel A. Pevzner,https://en.wikipedia.org/wiki/Pavel_A._Pevzner,CompBio,1,True,0.7397,0.7397,0.024,0.7828,-1.305,0.8095,0.4894,0.1673,0.8272
+Roderic D. M. Page,https://en.wikipedia.org/wiki/Roderic_D._M._Page,CompBio,1,True,0.2907,0.2907,0.0034,0.395,-2.6114,0.4713,0.666,0.177,0.6002
+Genome@home,https://en.wikipedia.org/wiki/Genome@home,CompBio,1,False,0.2378,0.2318,0.0033,0.4298,-2.5539,0.507,0.5403,0.1083,0.7417
+STR analysis,https://en.wikipedia.org/wiki/STR_analysis,CompBio,1,False,0.4404,0.2891,0.0086,0.5833,-2.1277,0.6376,0.5143,0.2104,0.7368
+Minimum information required in the annotation of models,https://en.wikipedia.org/wiki/Minimum_information_required_in_the_annotation_of_models,CompBio,1,False,0.7398,0.3899,0.0251,0.9003,-1.0114,0.9165,0.5223,0.1756,0.7738
+Webtag,https://en.wikipedia.org/wiki/Webtag,CompBio,1,False,0.2035,0.2035,0.002,0.3379,-2.7237,0.4289,0.5019,0.1416,0.7971
+InterMine,https://en.wikipedia.org/wiki/InterMine,CompBio,1,False,0.9513,0.8459,0.0408,0.9598,-0.3316,0.9648,0.9235,0.6325,0.7779
+Root mean square deviation of atomic positions,https://en.wikipedia.org/wiki/Root_mean_square_deviation_of_atomic_positions,CompBio,1,False,0.6704,0.5904,0.0195,0.7116,-1.568,0.74,0.6613,0.3591,0.6473
+UTOPIA (bioinformatics tools),https://en.wikipedia.org/wiki/UTOPIA_(bioinformatics_tools),CompBio,1,False,0.7763,0.5355,0.027,0.8762,-1.0083,0.9015,0.8137,0.1809,0.8544
+Protein family,https://en.wikipedia.org/wiki/Protein_family,CompBio,1,False,0.7361,0.4248,0.0246,0.8727,-1.0533,0.9178,0.4919,0.2988,0.7187
+Philab Industries,https://en.wikipedia.org/wiki/Philab_Industries,CompBio,1,False,0.1977,0.1977,0.0032,0.3747,-2.5564,0.5503,0.3403,0.1525,0.4578
+Nurcan Tunçbağ,https://en.wikipedia.org/wiki/Nurcan_Tun%C3%A7ba%C4%9F,CompBio,1,True,0.0976,0.0976,0.0007,0.1919,-2.9114,0.2828,0.5114,0.1049,0.6409
+Entrez,https://en.wikipedia.org/wiki/Entrez,CompBio,1,False,0.1295,0.1295,0.0008,0.2062,-2.8911,0.282,0.5044,0.1449,0.7795
+Ichiro Tsuda,https://en.wikipedia.org/wiki/Ichiro_Tsuda,CompBio,1,True,0.174,0.174,0.0011,0.2537,-2.8646,0.3289,0.5757,0.117,0.4365
+HUGO Gene Nomenclature Committee,https://en.wikipedia.org/wiki/HUGO_Gene_Nomenclature_Committee,CompBio,1,False,0.2088,0.2682,0.0029,0.4075,-2.603,0.4816,0.5431,0.1048,0.6163
+Adaptive sampling,https://en.wikipedia.org/wiki/Adaptive_sampling,CompBio,1,False,0.2639,0.275,0.0042,0.4159,-2.3858,0.565,0.5479,0.1706,0.4463
+Automated species identification,https://en.wikipedia.org/wiki/Automated_species_identification,CompBio,1,False,0.1775,0.2215,0.0022,0.3495,-2.6642,0.4565,0.3192,0.1757,0.377
+Darwin Core,https://en.wikipedia.org/wiki/Darwin_Core,CompBio,1,False,0.4698,0.6325,0.011,0.6667,-1.8196,0.7878,0.6459,0.1627,0.5902
+Vertebrate Genome Annotation Project,https://en.wikipedia.org/wiki/Vertebrate_Genome_Annotation_Project,CompBio,1,False,0.2277,0.169,0.0047,0.4437,-2.3178,0.6265,0.6358,0.1402,0.919
+Structural Classification of Proteins database,https://en.wikipedia.org/wiki/Structural_Classification_of_Proteins_database,CompBio,1,False,0.9143,0.6937,0.0376,0.957,-0.4698,0.9626,0.6979,0.1946,0.8855
+PROSITE,https://en.wikipedia.org/wiki/PROSITE,CompBio,1,False,0.3148,0.3148,0.0053,0.5095,-2.343,0.6028,0.5593,0.2509,0.8559
+RAPTOR (software),https://en.wikipedia.org/wiki/RAPTOR_(software),CompBio,1,False,0.6823,0.673,0.0203,0.7338,-1.482,0.7731,0.5321,0.4286,0.7903
+Phyloscan,https://en.wikipedia.org/wiki/Phyloscan,CompBio,1,False,0.3194,0.3194,0.0043,0.4134,-2.4933,0.4912,0.6498,0.1793,0.8142
+Luay Nakhleh,https://en.wikipedia.org/wiki/Luay_Nakhleh,CompBio,1,True,0.0887,0.0887,0.0004,0.1716,-2.959,0.254,0.543,0.1168,0.7494
+Eleazar Eskin,https://en.wikipedia.org/wiki/Eleazar_Eskin,CompBio,1,True,0.2522,0.2522,0.0025,0.3418,-2.7038,0.427,0.5777,0.1835,0.9173
+Global Infectious Disease Epidemiology Network,https://en.wikipedia.org/wiki/Global_Infectious_Disease_Epidemiology_Network,CompBio,1,False,0.4611,0.3631,0.0094,0.5746,-2.0598,0.6824,0.3265,0.1897,0.6972
+Phylogenetic bracketing,https://en.wikipedia.org/wiki/Phylogenetic_bracketing,CompBio,1,False,0.9753,0.615,0.043,0.9787,-0.1856,0.9813,0.6232,0.422,0.6991
+Patricia Babbitt,https://en.wikipedia.org/wiki/Patricia_Babbitt,CompBio,1,True,0.1415,0.1415,0.0007,0.2199,-2.9235,0.2844,0.3976,0.1279,0.5883
+Proteomics Standards Initiative,https://en.wikipedia.org/wiki/Proteomics_Standards_Initiative,CompBio,1,False,0.4668,0.4638,0.0176,0.9121,-1.1755,0.9274,0.6342,0.2106,0.5936
+ProbCons,https://en.wikipedia.org/wiki/ProbCons,CompBio,1,False,0.4152,0.4152,0.008,0.573,-2.1202,0.646,0.6711,0.2529,0.7809
+Nussinov algorithm,https://en.wikipedia.org/wiki/Nussinov_algorithm,CompBio,1,False,0.4967,0.4493,0.0111,0.6408,-1.9311,0.7083,0.4739,0.1687,0.785
+SOLiD sequencing,https://en.wikipedia.org/wiki/SOLiD_sequencing,CompBio,1,False,0.8593,0.7453,0.033,0.8777,-0.7893,0.8943,0.6421,0.3512,0.644
+WHAT IF software,https://en.wikipedia.org/wiki/WHAT_IF_software,CompBio,1,False,0.7057,0.7086,0.0219,0.7866,-1.3709,0.8168,0.5797,0.1991,0.7592
+Autophagy database,https://en.wikipedia.org/wiki/Autophagy_database,CompBio,1,False,0.1186,0.1058,0.0009,0.2207,-2.8544,0.3091,0.504,0.116,0.7937
+INSACOG,https://en.wikipedia.org/wiki/INSACOG,CompBio,1,False,0.1729,0.1729,0.0023,0.3262,-2.6303,0.4463,0.5553,0.1436,0.8001
+Jeffrey Skolnick,https://en.wikipedia.org/wiki/Jeffrey_Skolnick,CompBio,1,True,0.3707,0.3707,0.0058,0.4823,-2.3741,0.5498,0.7144,0.4747,0.8828
+PRINTS,https://en.wikipedia.org/wiki/PRINTS,CompBio,1,False,0.3818,0.3818,0.0068,0.5569,-2.2695,0.6258,0.6172,0.2536,0.9025
+ChEMBL,https://en.wikipedia.org/wiki/ChEMBL,CompBio,1,False,0.1024,0.1024,0.0006,0.2039,-2.9097,0.2823,0.4579,0.0851,0.7519
+Molecular Modeling Database,https://en.wikipedia.org/wiki/Molecular_Modeling_Database,CompBio,1,False,0.8,0.6544,0.0284,0.8459,-1.0428,0.8661,0.601,0.271,0.8566
+Tohoku Medical Megabank Project,https://en.wikipedia.org/wiki/Tohoku_Medical_Megabank_Project,CompBio,1,False,0.478,0.4981,0.01,0.5997,-2.0576,0.6734,0.2209,0.1548,0.5578
+UniPROBE,https://en.wikipedia.org/wiki/UniPROBE,CompBio,1,False,0.3044,0.3044,0.0041,0.4465,-2.5285,0.5268,0.3943,0.1997,0.7346
+Patrocladogram,https://en.wikipedia.org/wiki/Patrocladogram,CompBio,1,False,0.2284,0.2284,0.0025,0.3522,-2.6547,0.4546,0.6003,0.4287,0.7532
+GeneDx,https://en.wikipedia.org/wiki/GeneDx,CompBio,1,False,0.4248,0.4248,0.0086,0.6074,-2.0729,0.6766,0.3052,0.2601,0.6432
+National Center for Biomedical Ontology,https://en.wikipedia.org/wiki/National_Center_for_Biomedical_Ontology,CompBio,1,False,0.7323,0.2476,0.0242,0.8626,-1.0897,0.9007,0.5682,0.2522,0.6135
+DbDNV,https://en.wikipedia.org/wiki/DbDNV,CompBio,1,False,0.3056,0.3056,0.0051,0.5192,-2.4034,0.5848,0.4485,0.2832,0.893
+Michael Langston,https://en.wikipedia.org/wiki/Michael_Langston,CompBio,1,True,0.0999,0.0999,0.0005,0.1838,-2.9394,0.2655,0.6206,0.0877,0.7518
+Variable-order Bayesian network,https://en.wikipedia.org/wiki/Variable-order_Bayesian_network,CompBio,1,False,0.5091,0.2297,0.0118,0.6807,-1.8896,0.7362,0.3628,0.1401,0.4713
+Open protein structure annotation network,https://en.wikipedia.org/wiki/Open_protein_structure_annotation_network,CompBio,1,False,0.8415,0.6304,0.0319,0.9127,-0.6462,0.977,0.6775,0.3203,0.8788
+Atlas of UTR Regulatory Activity,https://en.wikipedia.org/wiki/Atlas_of_UTR_Regulatory_Activity,CompBio,1,False,0.5919,0.718,0.0168,0.8096,-1.4753,0.8437,0.3957,0.2714,0.8098
+Synthetic Gene Database,https://en.wikipedia.org/wiki/Synthetic_Gene_Database,CompBio,1,False,0.3329,0.0969,0.0046,0.4439,-2.4918,0.4999,0.2685,0.0793,0.8113
+Global Species Database,https://en.wikipedia.org/wiki/Global_Species_Database,CompBio,1,False,0.2139,0.181,0.0025,0.3758,-2.652,0.4635,0.5114,0.2278,0.6402
+PRIAM enzyme-specific profiles,https://en.wikipedia.org/wiki/PRIAM_enzyme-specific_profiles,CompBio,1,False,0.7023,0.7028,0.0217,0.7825,-1.3674,0.8181,0.3437,0.2271,0.593
+Little b (programming language),https://en.wikipedia.org/wiki/Little_b_(programming_language),CompBio,1,False,0.3343,0.2935,0.007,0.5974,-2.1708,0.6568,0.4005,0.1325,0.557
+BioPHP,https://en.wikipedia.org/wiki/BioPHP,CompBio,1,False,0.8966,0.8966,0.0361,0.9128,-0.615,0.9247,0.9142,0.7426,0.8919
+Djungelskog (bacteriophage),https://en.wikipedia.org/wiki/Djungelskog_(bacteriophage),CompBio,1,False,0.1901,0.1017,0.0015,0.2887,-2.7995,0.3795,0.3664,0.1194,0.2283
+X-PLOR,https://en.wikipedia.org/wiki/X-PLOR,CompBio,1,False,0.7569,0.7569,0.0253,0.8056,-1.1891,0.8442,0.6324,0.2271,0.8592
+Metabolic flux analysis,https://en.wikipedia.org/wiki/Metabolic_flux_analysis,CompBio,1,False,0.9639,0.8624,0.042,0.9823,-0.2208,0.9891,0.3275,0.2833,0.7029
+Clone manager,https://en.wikipedia.org/wiki/Clone_manager,CompBio,1,False,0.2994,0.3036,0.0037,0.3839,-2.5545,0.467,0.6016,0.1336,0.8833
+NONCODE,https://en.wikipedia.org/wiki/NONCODE,CompBio,1,False,0.6958,0.6958,0.0211,0.7542,-1.4675,0.7819,0.3803,0.14,0.7527
+ARDB,https://en.wikipedia.org/wiki/ARDB,CompBio,1,False,0.1271,0.1271,0.0011,0.2358,-2.8217,0.3283,0.4856,0.1117,0.7388
+BioCreative,https://en.wikipedia.org/wiki/BioCreative,CompBio,1,False,0.8048,0.8048,0.0288,0.8484,-0.9991,0.8796,0.2546,0.2027,0.671
+3did,https://en.wikipedia.org/wiki/3did,CompBio,1,False,0.7904,0.7904,0.0277,0.8337,-1.0502,0.877,0.7057,0.5246,0.8551
+Register of Antarctic Marine Species,https://en.wikipedia.org/wiki/Register_of_Antarctic_Marine_Species,CompBio,1,False,0.6296,0.473,0.0173,0.7235,-1.6255,0.765,0.3694,0.1499,0.7082
+ProGlycProt,https://en.wikipedia.org/wiki/ProGlycProt,CompBio,1,False,0.1675,0.1675,0.0009,0.2384,-2.8918,0.3086,0.3881,0.0842,0.7209
+Batch effect,https://en.wikipedia.org/wiki/Batch_effect,CompBio,1,False,0.2801,0.2023,0.003,0.3472,-2.6716,0.4141,0.5219,0.2784,0.6861
+Sequence Ontology,https://en.wikipedia.org/wiki/Sequence_Ontology,CompBio,1,False,0.9987,0.8895,0.0452,0.9993,-0.0127,0.9994,0.3813,0.1353,0.7955
+Dual-flashlight plot,https://en.wikipedia.org/wiki/Dual-flashlight_plot,CompBio,1,False,0.1181,0.1382,0.0007,0.2154,-2.8957,0.3106,0.43,0.095,0.4692
+Full-parasites,https://en.wikipedia.org/wiki/Full-parasites,CompBio,1,False,0.0818,0.0873,0.0003,0.1614,-2.9702,0.2305,0.3035,0.0885,0.7511
+CIBERSORT,https://en.wikipedia.org/wiki/CIBERSORT,CompBio,1,False,0.309,0.309,0.0046,0.4642,-2.4313,0.5768,0.5772,0.1194,0.7589
+Simple Modular Architecture Research Tool,https://en.wikipedia.org/wiki/Simple_Modular_Architecture_Research_Tool,CompBio,1,False,0.4997,0.1847,0.0106,0.5772,-2.0605,0.65,0.6962,0.1215,0.9313
+Animal Genome Size Database,https://en.wikipedia.org/wiki/Animal_Genome_Size_Database,CompBio,1,False,0.2266,0.23,0.0025,0.3503,-2.6537,0.4459,0.5105,0.1878,0.8536
+YASARA,https://en.wikipedia.org/wiki/YASARA,CompBio,1,False,0.361,0.361,0.0067,0.5166,-2.1529,0.6428,0.5974,0.2059,0.6897
+Global distance test,https://en.wikipedia.org/wiki/Global_distance_test,CompBio,1,False,0.7333,0.6163,0.0236,0.7703,-1.313,0.797,0.6885,0.5023,0.743
+Tandem Repeats Database,https://en.wikipedia.org/wiki/Tandem_Repeats_Database,CompBio,1,False,0.1586,0.0932,0.0013,0.2658,-2.7835,0.3596,0.3315,0.1123,0.7543
+Yeast Promoter Atlas,https://en.wikipedia.org/wiki/Yeast_Promoter_Atlas,CompBio,1,False,0.2652,0.1571,0.0029,0.3667,-2.6417,0.4354,0.3317,0.0912,0.3823
+StarBase (biological database),https://en.wikipedia.org/wiki/StarBase_(biological_database),CompBio,1,False,0.7016,0.7059,0.0215,0.7622,-1.4302,0.7922,0.37,0.5269,0.8966
+Journal of Theoretical Biology,https://en.wikipedia.org/wiki/Journal_of_Theoretical_Biology,CompBio,1,False,0.2399,0.1814,0.0033,0.4351,-2.5622,0.5093,0.5302,0.1076,0.6788
+ConoServer,https://en.wikipedia.org/wiki/ConoServer,CompBio,1,False,0.2306,0.2306,0.0025,0.3895,-2.6972,0.4437,0.4442,0.1082,0.4669
+Affinity electrophoresis,https://en.wikipedia.org/wiki/Affinity_electrophoresis,Near field,0,False,0.8745,0.7679,0.0343,0.9162,-0.674,0.9311,0.6769,0.3624,0.6576
+Nucleic acid tertiary structure,https://en.wikipedia.org/wiki/Nucleic_acid_tertiary_structure,Near field,0,False,0.9131,0.7358,0.0375,0.9525,-0.484,0.9601,0.7112,0.4691,0.698
+Transactivation,https://en.wikipedia.org/wiki/Transactivation,Near field,0,False,0.195,0.195,0.002,0.3196,-2.6825,0.4141,0.3571,0.1132,0.5321
+Epigenetic regulation of transposable elements in the plant kingdom,https://en.wikipedia.org/wiki/Epigenetic_regulation_of_transposable_elements_in_the_plant_kingdom,Near field,0,False,0.494,0.2708,0.011,0.6381,-1.9196,0.7158,0.575,0.1729,0.3425
+International Max Planck Research School for Molecular and Cellular Biology,https://en.wikipedia.org/wiki/International_Max_Planck_Research_School_for_Molecular_and_Cellular_Biology,Near field,0,False,0.5752,0.1931,0.0142,0.6476,-1.8289,0.7038,0.4758,0.1737,0.7395
+T7 DNA helicase,https://en.wikipedia.org/wiki/T7_DNA_helicase,Near field,0,False,0.3006,0.2761,0.0043,0.4401,-2.4544,0.5481,0.4179,0.089,0.5862
+Emerin,https://en.wikipedia.org/wiki/Emerin,Near field,0,False,0.1437,0.1437,0.0016,0.2861,-2.7437,0.4127,0.4358,0.097,0.4393
+Transrepression,https://en.wikipedia.org/wiki/Transrepression,Near field,0,False,0.3713,0.3713,0.0058,0.4613,-2.3747,0.5417,0.479,0.1603,0.5425
+Lipoblast,https://en.wikipedia.org/wiki/Lipoblast,Near field,0,False,0.1524,0.1524,0.0015,0.2999,-2.7822,0.4076,0.2753,0.0825,0.3974
+Cell division orientation,https://en.wikipedia.org/wiki/Cell_division_orientation,Near field,0,False,0.324,0.3569,0.0048,0.4525,-2.4248,0.5589,0.3519,0.1669,0.3022
+Pro-gastrin-releasing-peptide,https://en.wikipedia.org/wiki/Pro-gastrin-releasing-peptide,Near field,0,False,0.1684,0.1624,0.002,0.3035,-2.6642,0.4364,0.3169,0.1737,0.289
+Decellularization,https://en.wikipedia.org/wiki/Decellularization,Near field,0,False,0.322,0.322,0.0058,0.5128,-2.251,0.6544,0.3027,0.14,0.3816
+Contact guidance,https://en.wikipedia.org/wiki/Contact_guidance,Near field,0,False,0.1817,0.1939,0.0017,0.2834,-2.7224,0.3806,0.3477,0.1091,0.2931
+MecA,https://en.wikipedia.org/wiki/MecA,Near field,0,False,0.1567,0.1567,0.0012,0.2486,-2.8127,0.33,0.4681,0.1245,0.4188
+Turgor pressure,https://en.wikipedia.org/wiki/Turgor_pressure,Near field,0,False,0.2804,0.2924,0.0031,0.3713,-2.6475,0.4306,0.387,0.1674,0.1406
+Polyclonal B cell response,https://en.wikipedia.org/wiki/Polyclonal_B_cell_response,Near field,0,False,0.7196,0.765,0.0245,0.923,-0.867,0.976,0.227,0.1796,0.1191
+Phenocopy,https://en.wikipedia.org/wiki/Phenocopy,Near field,0,False,0.2801,0.2801,0.0033,0.3911,-2.6116,0.4698,0.4614,0.0967,0.3074
+Exome,https://en.wikipedia.org/wiki/Exome,Near field,0,False,0.7466,0.8619,0.025,0.8545,-1.0734,0.9039,0.4891,0.3416,0.7047
+Tumor mutational burden,https://en.wikipedia.org/wiki/Tumor_mutational_burden,Near field,0,False,0.7153,0.4204,0.0226,0.7835,-1.2894,0.8378,0.1115,0.5016,0.2827
+Genetic code,https://en.wikipedia.org/wiki/Genetic_code,Near field,0,False,0.2406,0.2548,0.0034,0.3855,-2.465,0.5067,0.4929,0.2202,0.5443
+Outline of eugenics,https://en.wikipedia.org/wiki/Outline_of_eugenics,Near field,0,False,0.2458,0.2458,0.0024,0.3652,-2.7118,0.4297,0.5232,0.0939,0.334
+Allotype (immunology),https://en.wikipedia.org/wiki/Allotype_(immunology),Near field,0,False,0.2976,0.3193,0.0038,0.4017,-2.5345,0.4936,0.3653,0.1248,0.3941
+Diallel cross,https://en.wikipedia.org/wiki/Diallel_cross,Near field,0,False,0.2803,0.1679,0.0036,0.3974,-2.5369,0.5123,0.3489,0.09,0.3519
+Codon reassignment,https://en.wikipedia.org/wiki/Codon_reassignment,Near field,0,False,0.1813,0.1579,0.0019,0.3136,-2.715,0.4192,0.4745,0.1651,0.3128
+Assay,https://en.wikipedia.org/wiki/Assay,Near field,0,False,0.1569,0.1481,0.0009,0.2491,-2.8767,0.3288,0.4165,0.0905,0.4506
+Strep-tag,https://en.wikipedia.org/wiki/Strep-tag,Near field,0,False,0.371,0.3733,0.0061,0.5201,-2.3463,0.5842,0.5058,0.1599,0.5567
+Gaseous mediator,https://en.wikipedia.org/wiki/Gaseous_mediator,Near field,0,False,0.1194,0.1194,0.0006,0.2096,-2.9214,0.2846,0.385,0.1054,0.2973
+Pharmacology,https://en.wikipedia.org/wiki/Pharmacology,Near field,0,False,0.3149,0.168,0.0053,0.5244,-2.3757,0.5929,0.447,0.1856,0.3553
+Glutaminolysis,https://en.wikipedia.org/wiki/Glutaminolysis,Near field,0,False,0.1081,0.1081,0.0006,0.1916,-2.925,0.2669,0.3279,0.099,0.3374
+Retromer,https://en.wikipedia.org/wiki/Retromer,Near field,0,False,0.2846,0.2846,0.0042,0.4636,-2.4743,0.5439,0.5131,0.1788,0.4034
+Agricultural chemistry,https://en.wikipedia.org/wiki/Agricultural_chemistry,Near field,0,False,0.0793,0.0783,0.0003,0.1542,-2.9809,0.2226,0.3912,0.0807,0.2272
+Matrix metalloproteinase inhibitor,https://en.wikipedia.org/wiki/Matrix_metalloproteinase_inhibitor,Near field,0,False,0.148,0.0933,0.0012,0.2713,-2.8288,0.3478,0.4015,0.0789,0.4613
+Potential natural vegetation,https://en.wikipedia.org/wiki/Potential_natural_vegetation,Near field,0,False,0.1202,0.1013,0.001,0.2282,-2.8285,0.3252,0.3587,0.0894,0.2508
+Maternal effect,https://en.wikipedia.org/wiki/Maternal_effect,Near field,0,False,0.232,0.1874,0.0026,0.3693,-2.6458,0.4453,0.5343,0.1721,0.2657
+Land consumption,https://en.wikipedia.org/wiki/Land_consumption,Near field,0,False,0.1569,0.1569,0.0011,0.2725,-2.8585,0.345,0.4759,0.103,0.2569
+Plant cover,https://en.wikipedia.org/wiki/Plant_cover,Near field,0,False,0.4987,0.347,0.0106,0.5864,-2.0496,0.6453,0.3157,0.141,0.3543
+Massachusetts Division of Ecological Restoration,https://en.wikipedia.org/wiki/Massachusetts_Division_of_Ecological_Restoration,Near field,0,False,0.1989,0.2019,0.0015,0.2836,-2.8057,0.3625,0.4825,0.0917,0.2421
+Ecocomposition,https://en.wikipedia.org/wiki/Ecocomposition,Near field,0,False,0.0959,0.0959,0.0004,0.1655,-2.9637,0.2329,0.4069,0.0707,0.2746
+Pursuit predation,https://en.wikipedia.org/wiki/Pursuit_predation,Near field,0,False,0.1275,0.1275,0.0008,0.2412,-2.8934,0.3174,0.4789,0.148,0.4244
+Pocosin,https://en.wikipedia.org/wiki/Pocosin,Near field,0,False,0.1599,0.1599,0.0008,0.2306,-2.9109,0.293,0.3907,0.0821,0.2379
+Zodletone Mountain,https://en.wikipedia.org/wiki/Zodletone_Mountain,Near field,0,False,0.1316,0.1316,0.0006,0.2127,-2.9282,0.2889,0.4079,0.0731,0.2816
+Garrod Lecture and Medal,https://en.wikipedia.org/wiki/Garrod_Lecture_and_Medal,Near field,0,False,0.2508,0.2508,0.0031,0.4245,-2.6199,0.4797,0.305,0.0895,0.346
+Fermentation theory,https://en.wikipedia.org/wiki/Fermentation_theory,Near field,0,False,0.0806,0.1046,0.0004,0.1572,-2.9455,0.2324,0.4036,0.1048,0.3197
+Thanatotranscriptome,https://en.wikipedia.org/wiki/Thanatotranscriptome,Near field,0,False,0.1145,0.1145,0.0009,0.206,-2.8413,0.2926,0.4258,0.1502,0.4984
+Host microbe interactions in Caenorhabditis elegans,https://en.wikipedia.org/wiki/Host_microbe_interactions_in_Caenorhabditis_elegans,Near field,0,False,0.6789,0.352,0.0201,0.7313,-1.5068,0.7696,0.4094,0.4019,0.3832
+Phage display,https://en.wikipedia.org/wiki/Phage_display,Near field,0,False,0.3299,0.402,0.0052,0.4753,-2.3488,0.5813,0.476,0.1313,0.7106
+Microbiologist,https://en.wikipedia.org/wiki/Microbiologist,Near field,0,False,0.1076,0.1076,0.0005,0.196,-2.9384,0.273,0.4475,0.1059,0.4201
+Placental microbiome,https://en.wikipedia.org/wiki/Placental_microbiome,Near field,0,False,0.9164,0.3622,0.0377,0.9275,-0.5243,0.9368,0.3609,0.3388,0.364
+Stereopsis recovery,https://en.wikipedia.org/wiki/Stereopsis_recovery,Near field,0,False,0.2209,0.2118,0.0018,0.3013,-2.7803,0.3667,0.3566,0.2083,0.3039
+Genetically encoded voltage indicator,https://en.wikipedia.org/wiki/Genetically_encoded_voltage_indicator,Near field,0,False,0.2822,0.3304,0.0037,0.426,-2.5445,0.5158,0.4235,0.0831,0.301
+Biological motion,https://en.wikipedia.org/wiki/Biological_motion,Near field,0,False,0.1602,0.0952,0.0014,0.269,-2.7912,0.3685,0.4574,0.1106,0.3656
+Representational drift,https://en.wikipedia.org/wiki/Representational_drift,Near field,0,False,0.2746,0.2746,0.0035,0.4081,-2.5656,0.5102,0.3489,0.1416,0.3554
+Neuroenhancement,https://en.wikipedia.org/wiki/Neuroenhancement,Near field,0,False,0.1066,0.1066,0.0004,0.1782,-2.9566,0.242,0.3746,0.1035,0.2844
+Altered state of consciousness,https://en.wikipedia.org/wiki/Altered_state_of_consciousness,Near field,0,False,0.1217,0.1062,0.0007,0.226,-2.8975,0.3017,0.4258,0.0901,0.2546
+False tagging theory,https://en.wikipedia.org/wiki/False_tagging_theory,Near field,0,False,0.1559,0.1315,0.001,0.2387,-2.8645,0.3134,0.4728,0.0945,0.3354
+Trion (neural networks),https://en.wikipedia.org/wiki/Trion_(neural_networks),Near field,0,False,0.3876,0.1849,0.0072,0.5548,-2.154,0.634,0.2686,0.1233,0.3046
+Drug pleiotropy,https://en.wikipedia.org/wiki/Drug_pleiotropy,Near field,0,False,0.2029,0.1777,0.0032,0.3566,-2.4943,0.5075,0.3456,0.0981,0.2243
+Autopharmacology,https://en.wikipedia.org/wiki/Autopharmacology,Near field,0,False,0.107,0.107,0.0007,0.2042,-2.9073,0.3013,0.4763,0.1239,0.3538
+Targeted protein degradation,https://en.wikipedia.org/wiki/Targeted_protein_degradation,Near field,0,False,0.4281,0.1978,0.0083,0.5565,-2.0917,0.6355,0.4026,0.134,0.3589
+Bioassay,https://en.wikipedia.org/wiki/Bioassay,Near field,0,False,0.1114,0.1177,0.0006,0.2098,-2.9219,0.2929,0.4038,0.1007,0.3233
+Polymer-protein hybrid,https://en.wikipedia.org/wiki/Polymer-protein_hybrid,Near field,0,False,0.8498,0.4571,0.0323,0.9133,-0.7599,0.9289,0.6452,0.1993,0.3177
+Drug vectorization,https://en.wikipedia.org/wiki/Drug_vectorization,Near field,0,False,0.2773,0.1165,0.0041,0.4265,-2.4323,0.5644,0.2695,0.1134,0.2489
+Quantitative systems pharmacology,https://en.wikipedia.org/wiki/Quantitative_systems_pharmacology,Near field,0,False,0.7056,0.2347,0.0219,0.794,-1.371,0.8172,0.4111,0.2499,0.6639
+Additive effect,https://en.wikipedia.org/wiki/Additive_effect,Near field,0,False,0.1852,0.1622,0.0019,0.3128,-2.7204,0.4359,0.4271,0.1516,0.1724
+Co-stimulation,https://en.wikipedia.org/wiki/Co-stimulation,Near field,0,False,0.7527,0.7527,0.0251,0.8137,-1.1915,0.862,0.1918,0.1316,0.15
+Timeline of immunology,https://en.wikipedia.org/wiki/Timeline_of_immunology,Near field,0,False,0.8689,0.8687,0.0339,0.9163,-0.6699,0.9497,0.2338,0.2307,0.2468
+Human milk immunity,https://en.wikipedia.org/wiki/Human_milk_immunity,Near field,0,False,0.5583,0.6363,0.0142,0.7257,-1.718,0.7876,0.2423,0.0874,0.2999
+Tetraspanin,https://en.wikipedia.org/wiki/Tetraspanin,Near field,0,False,0.3694,0.3694,0.0075,0.5667,-2.0757,0.7126,0.5334,0.2313,0.4159
+Correlates of immunity,https://en.wikipedia.org/wiki/Correlates_of_immunity,Near field,0,False,0.4628,0.3818,0.0127,0.7744,-1.6777,0.8091,0.199,0.231,0.2875
+Dendritic cell,https://en.wikipedia.org/wiki/Dendritic_cell,Near field,0,False,0.7624,0.7152,0.026,0.8532,-1.0612,0.901,0.2103,0.1445,0.1528
+Forssman antigen,https://en.wikipedia.org/wiki/Forssman_antigen,Near field,0,False,0.9565,0.9097,0.0413,0.9654,-0.2948,0.9731,0.1778,0.1283,0.2034
+Neopterin,https://en.wikipedia.org/wiki/Neopterin,Near field,0,False,0.3262,0.3262,0.0043,0.4245,-2.5388,0.4948,0.2823,0.1012,0.2562
+Multipolar spindles,https://en.wikipedia.org/wiki/Multipolar_spindles,Near field,0,False,0.2185,0.2185,0.0023,0.3423,-2.6764,0.4485,0.3541,0.115,0.2606
+Solid stress,https://en.wikipedia.org/wiki/Solid_stress,Near field,0,False,0.2414,0.2573,0.004,0.4758,-2.5078,0.5375,0.29,0.1615,0.1983
+Signs and symptoms of cancer,https://en.wikipedia.org/wiki/Signs_and_symptoms_of_cancer,Near field,0,False,0.3369,0.3002,0.0046,0.409,-2.5171,0.4808,0.2534,0.1418,0.2764
+Cancer survival rates,https://en.wikipedia.org/wiki/Cancer_survival_rates,Near field,0,False,0.6983,0.4862,0.0213,0.7383,-1.454,0.7756,0.1671,0.2912,0.2881
+Pseudoenzyme,https://en.wikipedia.org/wiki/Pseudoenzyme,Near field,0,False,0.4214,0.4214,0.0073,0.4887,-2.2994,0.553,0.4502,0.1707,0.4434
+Oncology nursing,https://en.wikipedia.org/wiki/Oncology_nursing,Near field,0,False,0.6985,0.4837,0.0212,0.7307,-1.4829,0.7597,0.1229,0.3761,0.2127
+Hypervascularity,https://en.wikipedia.org/wiki/Hypervascularity,Near field,0,False,0.3561,0.3561,0.0048,0.402,-2.5533,0.446,0.2453,0.1378,0.2812
+Personalized onco-genomics,https://en.wikipedia.org/wiki/Personalized_onco-genomics,Near field,0,False,0.5309,0.5528,0.0127,0.6576,-1.7871,0.7685,0.2629,0.2195,0.5319
+Methodological advisor,https://en.wikipedia.org/wiki/Methodological_advisor,Near field,0,False,0.1736,0.1717,0.0018,0.3309,-2.7405,0.4037,0.3608,0.0897,0.5316
+Moment (statistics),https://en.wikipedia.org/wiki/Moment_(statistics),Near field,0,False,0.1794,0.2166,0.0013,0.2757,-2.8233,0.3625,0.4585,0.0822,0.2653
+Outline of statistics,https://en.wikipedia.org/wiki/Outline_of_statistics,Near field,0,False,0.1496,0.1202,0.0008,0.2268,-2.8984,0.2911,0.4648,0.0841,0.3089
+Statistics,https://en.wikipedia.org/wiki/Statistics,Near field,0,False,0.1442,0.1281,0.0011,0.2416,-2.813,0.3277,0.5015,0.1509,0.4886
+Statistician,https://en.wikipedia.org/wiki/Statistician,Near field,0,False,0.0879,0.0879,0.0003,0.1627,-2.9661,0.2317,0.4155,0.0686,0.4154
+Kenya National Bureau of Statistics,https://en.wikipedia.org/wiki/Kenya_National_Bureau_of_Statistics,Near field,0,False,0.0986,0.0972,0.0004,0.1748,-2.9456,0.2494,0.407,0.0668,0.4084
+Relational data mining,https://en.wikipedia.org/wiki/Relational_data_mining,Near field,0,False,0.6383,0.5489,0.0177,0.7016,-1.6143,0.7478,0.2112,0.1104,0.3806
+Feature scaling,https://en.wikipedia.org/wiki/Feature_scaling,Near field,0,False,0.2606,0.2258,0.0028,0.3527,-2.648,0.4285,0.2731,0.0798,0.6447
+Machine Learning and Knowledge Extraction,https://en.wikipedia.org/wiki/Machine_Learning_and_Knowledge_Extraction,Near field,0,False,0.4233,0.3361,0.0104,0.6983,-1.8063,0.7627,0.39,0.1667,0.4318
+Symbolic regression,https://en.wikipedia.org/wiki/Symbolic_regression,Near field,0,False,0.7533,0.6595,0.025,0.7857,-1.2509,0.8149,0.2313,0.1748,0.5385
+Rule induction,https://en.wikipedia.org/wiki/Rule_induction,Near field,0,False,0.7189,0.7447,0.0227,0.7875,-1.3249,0.821,0.2274,0.1623,0.4435
+Prompt engineering,https://en.wikipedia.org/wiki/Prompt_engineering,Near field,0,False,0.8736,0.7636,0.0343,0.934,-0.6355,0.9463,0.1677,0.1921,0.4218
+Decision tree pruning,https://en.wikipedia.org/wiki/Decision_tree_pruning,Near field,0,False,0.5623,0.5369,0.0137,0.6454,-1.8491,0.7201,0.27,0.21,0.5313
+The Master Algorithm,https://en.wikipedia.org/wiki/The_Master_Algorithm,Near field,0,False,0.6526,0.4653,0.0184,0.6957,-1.6262,0.7356,0.1604,0.1113,0.2346
+Transition (computer science),https://en.wikipedia.org/wiki/Transition_(computer_science),Near field,0,False,0.1405,0.1226,0.0019,0.2729,-2.7026,0.402,0.548,0.1147,0.4964
+Filter and refine,https://en.wikipedia.org/wiki/Filter_and_refine,Near field,0,False,0.1771,0.1199,0.0014,0.2849,-2.8132,0.378,0.4777,0.1374,0.6098
+Computational gastronomy,https://en.wikipedia.org/wiki/Computational_gastronomy,Near field,0,False,0.2928,0.1023,0.004,0.4079,-2.4721,0.5193,0.4544,0.0982,0.5465
+Peripheral,https://en.wikipedia.org/wiki/Peripheral,Near field,0,False,0.0967,0.0978,0.0006,0.1924,-2.9212,0.2822,0.4312,0.1127,0.3773
+Technology transfer in computer science,https://en.wikipedia.org/wiki/Technology_transfer_in_computer_science,Near field,0,False,0.4902,0.492,0.0106,0.6375,-2.0115,0.6867,0.7214,0.3911,0.6237
+Prefetching,https://en.wikipedia.org/wiki/Prefetching,Near field,0,False,0.1365,0.1365,0.0007,0.2089,-2.9148,0.278,0.4616,0.0831,0.5827
+Agnostic (data),https://en.wikipedia.org/wiki/Agnostic_(data),Near field,0,False,0.3792,0.2888,0.0058,0.4548,-2.4178,0.5262,0.5656,0.156,0.6393
+Boolean,https://en.wikipedia.org/wiki/Boolean,Near field,0,False,0.7545,0.3964,0.025,0.7795,-1.2636,0.8043,0.4879,0.1999,0.4826
+Superplasticizer,https://en.wikipedia.org/wiki/Superplasticizer,Near field,0,False,0.1184,0.1184,0.0006,0.2258,-2.9223,0.294,0.4295,0.0949,0.2627
+Eutectic system,https://en.wikipedia.org/wiki/Eutectic_system,Near field,0,False,0.0796,0.0796,0.0004,0.158,-2.9521,0.2349,0.4427,0.0918,0.3333
+Molecule,https://en.wikipedia.org/wiki/Molecule,Near field,0,False,0.526,0.3753,0.0116,0.58,-2.0417,0.621,0.5711,0.2601,0.5236
+Core–shell semiconductor nanocrystal,https://en.wikipedia.org/wiki/Core%E2%80%93shell_semiconductor_nanocrystal,Near field,0,False,0.466,0.1078,0.0089,0.5366,-2.2269,0.5857,0.4441,0.091,0.3632
+Electroconductive carbon black,https://en.wikipedia.org/wiki/Electroconductive_carbon_black,Near field,0,False,0.1804,0.1063,0.0012,0.2681,-2.8587,0.3316,0.4537,0.087,0.3089
+Organoantimony-based Lewis acids,https://en.wikipedia.org/wiki/Organoantimony-based_Lewis_acids,Near field,0,False,0.1684,0.1118,0.0012,0.2552,-2.8387,0.3338,0.4106,0.0982,0.4279
+Radioanalytical chemistry,https://en.wikipedia.org/wiki/Radioanalytical_chemistry,Near field,0,False,0.0985,0.1125,0.0006,0.186,-2.9219,0.2692,0.356,0.0985,0.4461
+Single-cell nanoencapsulation,https://en.wikipedia.org/wiki/Single-cell_nanoencapsulation,Near field,0,False,0.2202,0.1617,0.0052,0.4282,-2.1653,0.6329,0.3673,0.2251,0.3515
+Synchronous lateral excitation,https://en.wikipedia.org/wiki/Synchronous_lateral_excitation,Near field,0,False,0.1213,0.1265,0.0009,0.2188,-2.8659,0.311,0.3874,0.1072,0.3064
+HUN-REN Wigner Research Centre for Physics,https://en.wikipedia.org/wiki/HUN-REN_Wigner_Research_Centre_for_Physics,Near field,0,False,0.2284,0.1664,0.0022,0.3247,-2.7201,0.4093,0.5056,0.0858,0.4841
+AIC Judd Award,https://en.wikipedia.org/wiki/AIC_Judd_Award,Near field,0,False,0.0921,0.0921,0.0004,0.1788,-2.9621,0.2564,0.4302,0.0896,0.5151
+Nottingham effect,https://en.wikipedia.org/wiki/Nottingham_effect,Near field,0,False,0.2263,0.1007,0.0024,0.3555,-2.6726,0.4549,0.4332,0.0994,0.2129
+Wohlfarth Lectureship,https://en.wikipedia.org/wiki/Wohlfarth_Lectureship,Near field,0,False,0.0781,0.0781,0.0002,0.1501,-2.9912,0.216,0.3504,0.0781,0.444
+Thermal energy,https://en.wikipedia.org/wiki/Thermal_energy,Near field,0,False,0.3656,0.1843,0.0052,0.4292,-2.4954,0.4827,0.5296,0.1033,0.2072
+Quasi-isodynamic stellarator,https://en.wikipedia.org/wiki/Quasi-isodynamic_stellarator,Near field,0,False,0.1466,0.1466,0.0011,0.2476,-2.845,0.3448,0.4413,0.1389,0.4015
+Shockwave cosmology,https://en.wikipedia.org/wiki/Shockwave_cosmology,Near field,0,False,0.1472,0.1472,0.0009,0.248,-2.8711,0.3181,0.3483,0.0912,0.2521
+Yellow brick road (mathematics),https://en.wikipedia.org/wiki/Yellow_brick_road_(mathematics),Near field,0,False,0.0895,0.0936,0.0004,0.1735,-2.9514,0.2538,0.4022,0.0863,0.2871
+Recreational mathematics,https://en.wikipedia.org/wiki/Recreational_mathematics,Near field,0,False,0.0951,0.0951,0.0004,0.1878,-2.9518,0.2636,0.4545,0.0888,0.2646
+Language of mathematics,https://en.wikipedia.org/wiki/Language_of_mathematics,Near field,0,False,0.4821,0.2645,0.0118,0.6789,-1.7305,0.8228,0.3332,0.1211,0.2546
+FrontierMath,https://en.wikipedia.org/wiki/FrontierMath,Near field,0,False,0.4651,0.4651,0.009,0.5363,-2.1976,0.5995,0.2756,0.1053,0.4335
+Mathematics,https://en.wikipedia.org/wiki/Mathematics,Near field,0,False,0.138,0.138,0.0009,0.2414,-2.8579,0.3266,0.5939,0.0902,0.4004
+Vuong's closeness test,https://en.wikipedia.org/wiki/Vuong%27s_closeness_test,Near field,0,False,0.1148,0.1147,0.0008,0.212,-2.873,0.291,0.3808,0.1279,0.4026
+Mathematics Anxiety Rating Scale,https://en.wikipedia.org/wiki/Mathematics_Anxiety_Rating_Scale,Near field,0,False,0.1393,0.1081,0.0007,0.2195,-2.9145,0.2931,0.4161,0.087,0.3666
+Gmina Ślesin,https://en.wikipedia.org/wiki/Gmina_%C5%9Alesin,Random,0,False,0.1174,0.1174,0.0006,0.2269,-2.9289,0.2995,0.4239,0.0895,0.1686
+Yuri Temirkanov,https://en.wikipedia.org/wiki/Yuri_Temirkanov,Random,0,True,0.1045,0.1045,0.0005,0.1951,-2.9476,0.2664,0.4672,0.0833,0.2332
+Bice Lazzari,https://en.wikipedia.org/wiki/Bice_Lazzari,Random,0,True,0.0729,0.0729,0.0003,0.1443,-2.9829,0.2152,0.414,0.0736,0.2397
+Gamamundo,https://en.wikipedia.org/wiki/Gamamundo,Random,0,False,0.1437,0.1437,0.0007,0.2203,-2.9071,0.2891,0.3286,0.0929,0.3204
+Catholic Church in Haiti,https://en.wikipedia.org/wiki/Catholic_Church_in_Haiti,Random,0,False,0.0943,0.0943,0.0003,0.1731,-2.9826,0.239,0.3672,0.0943,0.2363
+Laelia Armine Cockburn,https://en.wikipedia.org/wiki/Laelia_Armine_Cockburn,Random,0,True,0.0968,0.0968,0.0004,0.1816,-2.9613,0.2467,0.4579,0.0765,0.2266
+List of Le Chevalier D'Eon characters,https://en.wikipedia.org/wiki/List_of_Le_Chevalier_D%27Eon_characters,Random,0,False,0.0765,0.0787,0.0003,0.153,-2.9744,0.2234,0.3731,0.0787,0.3738
+Bianchini,https://en.wikipedia.org/wiki/Bianchini,Random,0,False,0.2754,0.2754,0.0036,0.426,-2.5451,0.5276,0.3794,0.0751,0.3084
+Family and Friends Railcard,https://en.wikipedia.org/wiki/Family_and_Friends_Railcard,Random,0,False,0.1367,0.1769,0.0013,0.2636,-2.7993,0.3807,0.4139,0.1163,0.4003
+Pak Suet Sin,https://en.wikipedia.org/wiki/Pak_Suet_Sin,Random,0,True,0.1209,0.1209,0.0005,0.1968,-2.9501,0.2595,0.4511,0.0771,0.2566
+Federal Reserve Bank of Richmond Charlotte Branch,https://en.wikipedia.org/wiki/Federal_Reserve_Bank_of_Richmond_Charlotte_Branch,Random,0,False,0.1187,0.0997,0.0006,0.2112,-2.9224,0.2978,0.4464,0.0893,0.3278
+Rebecca Clough,https://en.wikipedia.org/wiki/Rebecca_Clough,Random,0,True,0.0903,0.0903,0.0003,0.1661,-2.9715,0.238,0.4976,0.0749,0.2489
+Anichkovs,https://en.wikipedia.org/wiki/Anichkovs,Random,0,False,0.1174,0.1174,0.0008,0.2315,-2.886,0.3399,0.3754,0.1192,0.2606
+Taesong-guyok,https://en.wikipedia.org/wiki/Taesong-guyok,Random,0,False,0.0965,0.0965,0.0004,0.1813,-2.9521,0.2615,0.3272,0.1025,0.2332
+"Maligaya, Malaybalay","https://en.wikipedia.org/wiki/Maligaya,_Malaybalay",Random,0,False,0.1191,0.1191,0.0006,0.2181,-2.9275,0.2967,0.4196,0.0845,0.1946
+Allen Water Station,https://en.wikipedia.org/wiki/Allen_Water_Station,Random,0,False,0.1401,0.1229,0.001,0.2547,-2.8762,0.3544,0.4113,0.1341,0.3005
+Jamshed Nusserwanjee Mehta,https://en.wikipedia.org/wiki/Jamshed_Nusserwanjee_Mehta,Random,0,True,0.1807,0.1807,0.0015,0.3206,-2.8007,0.3841,0.5771,0.0853,0.2867
+1986 Super League of Malawi,https://en.wikipedia.org/wiki/1986_Super_League_of_Malawi,Random,0,False,0.0798,0.0822,0.0002,0.1491,-2.9957,0.2103,0.3475,0.0822,0.1984
+Yoshitsugu Saitō,https://en.wikipedia.org/wiki/Yoshitsugu_Sait%C5%8D,Random,0,True,0.1131,0.1131,0.0005,0.1965,-2.9348,0.2704,0.4824,0.0987,0.232
+2003 Houston Bowl,https://en.wikipedia.org/wiki/2003_Houston_Bowl,Random,0,False,0.0923,0.0923,0.0003,0.1822,-2.9781,0.2549,0.4039,0.0873,0.2041
+CrimethInc.,https://en.wikipedia.org/wiki/CrimethInc.,Random,0,False,0.1109,0.1109,0.0004,0.1816,-2.9672,0.2477,0.4755,0.0762,0.2823
+Port Glasgow Athletic Juniors F.C.,https://en.wikipedia.org/wiki/Port_Glasgow_Athletic_Juniors_F.C.,Random,0,False,0.1823,0.1823,0.0013,0.2646,-2.821,0.3439,0.2872,0.0779,0.1533
+Schistophleps major,https://en.wikipedia.org/wiki/Schistophleps_major,Random,0,False,0.363,0.2917,0.0053,0.447,-2.4738,0.506,0.393,0.0773,0.4016
+Battle of Samdhara,https://en.wikipedia.org/wiki/Battle_of_Samdhara,Random,0,False,0.0975,0.1005,0.0004,0.1732,-2.9661,0.2451,0.3187,0.0714,0.2354
+Mathis Desloges,https://en.wikipedia.org/wiki/Mathis_Desloges,Random,0,True,0.1414,0.1414,0.001,0.265,-2.8581,0.3537,0.5021,0.0965,0.2047
+Morilloa,https://en.wikipedia.org/wiki/Morilloa,Random,0,False,0.2367,0.2367,0.0019,0.2968,-2.799,0.3534,0.4429,0.2006,0.2588
+Dracaena viridiflora,https://en.wikipedia.org/wiki/Dracaena_viridiflora,Random,0,False,0.4771,0.4771,0.0097,0.5842,-2.1173,0.6387,0.4479,0.2946,0.3306
+A Matter of Time (Laufey album),https://en.wikipedia.org/wiki/A_Matter_of_Time_(Laufey_album),Random,0,False,0.1772,0.0856,0.0013,0.2662,-2.8252,0.3546,0.3874,0.0714,0.2727
+Torbjørn Hansen,https://en.wikipedia.org/wiki/Torbj%C3%B8rn_Hansen,Random,0,True,0.1611,0.1611,0.0008,0.2251,-2.9085,0.2884,0.5286,0.083,0.2578
+Tyra Gittens-Spotsville,https://en.wikipedia.org/wiki/Tyra_Gittens-Spotsville,Random,0,True,0.0978,0.0978,0.0005,0.1931,-2.9426,0.2703,0.5039,0.0856,0.3313
+Middle River (Iowa),https://en.wikipedia.org/wiki/Middle_River_(Iowa),Random,0,False,0.1029,0.1049,0.0004,0.184,-2.9654,0.2609,0.4182,0.0954,0.131
+The Return: A Hasidic Experience,https://en.wikipedia.org/wiki/The_Return:_A_Hasidic_Experience,Random,0,False,0.1039,0.0946,0.0004,0.1899,-2.9645,0.2609,0.3919,0.0862,0.3443
+Irvinebank School of Arts Hall,https://en.wikipedia.org/wiki/Irvinebank_School_of_Arts_Hall,Random,0,False,0.3386,0.1035,0.0043,0.3902,-2.582,0.4406,0.3996,0.0686,0.2845
+1942 Boston College Eagles football team,https://en.wikipedia.org/wiki/1942_Boston_College_Eagles_football_team,Random,0,False,0.1305,0.1305,0.0005,0.2098,-2.9441,0.2667,0.4046,0.1009,0.1938
+Edmund William George,https://en.wikipedia.org/wiki/Edmund_William_George,Random,0,True,0.1107,0.1107,0.0005,0.1892,-2.9475,0.2644,0.6175,0.0834,0.2576
+Annie Ure,https://en.wikipedia.org/wiki/Annie_Ure,Random,0,True,0.095,0.095,0.0004,0.1705,-2.9613,0.2409,0.5155,0.0872,0.2426
+"Smith Valley, Indiana","https://en.wikipedia.org/wiki/Smith_Valley,_Indiana",Random,0,False,0.1469,0.1469,0.001,0.2673,-2.8758,0.3433,0.3596,0.0996,0.211
+Ann McGrath,https://en.wikipedia.org/wiki/Ann_McGrath,Random,0,True,0.0877,0.0877,0.0004,0.1613,-2.9589,0.2307,0.5331,0.0907,0.4226
+Ghada Ayadi,https://en.wikipedia.org/wiki/Ghada_Ayadi,Random,0,True,0.0903,0.0903,0.0004,0.1749,-2.9534,0.2581,0.4586,0.0889,0.2931
+Bad Man (Buc Fifty album),https://en.wikipedia.org/wiki/Bad_Man_(Buc_Fifty_album),Random,0,False,0.2397,0.2397,0.0021,0.3125,-2.7564,0.3823,0.3344,0.0987,0.2245
+Germania Flugzeugwerke,https://en.wikipedia.org/wiki/Germania_Flugzeugwerke,Random,0,False,0.0744,0.0744,0.0002,0.1421,-2.991,0.2084,0.3195,0.0688,0.3162
+1987–88 Iowa State Cyclones men's basketball team,https://en.wikipedia.org/wiki/1987%E2%80%9388_Iowa_State_Cyclones_men%27s_basketball_team,Random,0,False,0.1318,0.1188,0.0007,0.2261,-2.9181,0.3009,0.365,0.0786,0.2659
+The boy Jones,https://en.wikipedia.org/wiki/The_boy_Jones,Random,0,True,0.0962,0.0962,0.0004,0.1889,-2.9611,0.2588,0.6521,0.0962,0.2727
+Hayriye-Melech Xhundj,https://en.wikipedia.org/wiki/Hayriye-Melech_Xhundj,Random,0,True,0.1364,0.1364,0.0007,0.2296,-2.9181,0.2953,0.4648,0.0725,0.294
+Funhouse (Pink album),https://en.wikipedia.org/wiki/Funhouse_(Pink_album),Random,0,False,0.1661,0.1661,0.001,0.2567,-2.8789,0.3174,0.4226,0.1043,0.1501
+Flagellopantopus,https://en.wikipedia.org/wiki/Flagellopantopus,Random,0,False,0.2013,0.2013,0.0016,0.3194,-2.7943,0.3816,0.5064,0.1507,0.3095
+Charenton station,https://en.wikipedia.org/wiki/Charenton_station,Random,0,False,0.0782,0.0782,0.0002,0.146,-2.9927,0.2087,0.3919,0.0782,0.2407
+Dorothy F. Schmidt College of Arts and Letters,https://en.wikipedia.org/wiki/Dorothy_F._Schmidt_College_of_Arts_and_Letters,Random,0,False,0.0997,0.0997,0.0004,0.1964,-2.9619,0.255,0.414,0.0995,0.3435
+Australia national speedway team,https://en.wikipedia.org/wiki/Australia_national_speedway_team,Random,0,False,0.1677,0.1759,0.0012,0.2936,-2.8465,0.3571,0.3529,0.0811,0.2138
+Nashville International Airport,https://en.wikipedia.org/wiki/Nashville_International_Airport,Random,0,False,0.1269,0.0876,0.0005,0.2035,-2.9483,0.2658,0.4216,0.1037,0.2687
+Elachista hookeri,https://en.wikipedia.org/wiki/Elachista_hookeri,Random,0,False,0.3444,0.3444,0.0046,0.409,-2.5587,0.4642,0.4929,0.2145,0.336
+Camryn Miller,https://en.wikipedia.org/wiki/Camryn_Miller,Random,0,True,0.1019,0.1019,0.0004,0.188,-2.9559,0.2654,0.5034,0.0696,0.2596
+Hugo Silveira,https://en.wikipedia.org/wiki/Hugo_Silveira,Random,0,True,0.0817,0.0817,0.0003,0.1617,-2.9696,0.2261,0.4397,0.0764,0.272
+Red Tag (artificial fly),https://en.wikipedia.org/wiki/Red_Tag_(artificial_fly),Random,0,False,0.0939,0.1131,0.0005,0.1853,-2.932,0.2635,0.3739,0.0847,0.2426
+M. Anwarul Islam,https://en.wikipedia.org/wiki/M._Anwarul_Islam,Random,0,True,0.1428,0.1428,0.0006,0.2041,-2.9377,0.2616,0.4844,0.0727,0.2498
+Swedish conflicts with the Teutonic Order (1472–1488),https://en.wikipedia.org/wiki/Swedish_conflicts_with_the_Teutonic_Order_(1472%E2%80%931488),Random,0,False,0.1116,0.087,0.0006,0.212,-2.9218,0.2799,0.4111,0.0837,0.2995
+Japan at the 1984 Winter Paralympics,https://en.wikipedia.org/wiki/Japan_at_the_1984_Winter_Paralympics,Random,0,False,0.1025,0.1069,0.0004,0.1843,-2.9598,0.2476,0.3446,0.0873,0.3366
+Mexico City,https://en.wikipedia.org/wiki/Mexico_City,Lonnie examples,0,False,0.0935,0.0867,0.0005,0.1803,-2.9424,0.2582,0.5346,0.0924,0.1723
+Nice,https://en.wikipedia.org/wiki/Nice,Lonnie examples,0,False,0.1421,0.1421,0.0011,0.2677,-2.857,0.3704,0.5116,0.1155,0.1684
+Edinburgh,https://en.wikipedia.org/wiki/Edinburgh,Lonnie examples,0,False,0.1044,0.1044,0.0005,0.2002,-2.9398,0.2709,0.509,0.1031,0.184
+"Athens, Ohio","https://en.wikipedia.org/wiki/Athens,_Ohio",Lonnie examples,0,False,0.1092,0.1092,0.0004,0.1973,-2.956,0.2722,0.401,0.1115,0.3396
+Frida Kahlo,https://en.wikipedia.org/wiki/Frida_Kahlo,Lonnie examples,0,True,0.1407,0.1407,0.0009,0.2475,-2.8784,0.3408,0.6452,0.0953,0.2039
+Airport,https://en.wikipedia.org/wiki/Airport,Lonnie examples,0,False,0.1067,0.1067,0.0005,0.1861,-2.938,0.263,0.5096,0.1089,0.2523
+Airplane,https://en.wikipedia.org/wiki/Airplane,Lonnie examples,0,False,0.1185,0.1185,0.0004,0.1827,-2.9597,0.2456,0.4386,0.0912,0.2934
+Mother,https://en.wikipedia.org/wiki/Mother,Lonnie examples,0,False,0.1,0.1,0.0005,0.1779,-2.9255,0.25,0.5074,0.1061,0.205
+Father,https://en.wikipedia.org/wiki/Father,Lonnie examples,0,False,0.1185,0.1185,0.0006,0.2175,-2.9334,0.2815,0.4786,0.1035,0.2076
+Food,https://en.wikipedia.org/wiki/Food,Lonnie examples,0,False,0.1106,0.1204,0.0007,0.2144,-2.9053,0.3039,0.5336,0.1328,0.2992
