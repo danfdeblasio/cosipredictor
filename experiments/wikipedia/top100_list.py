@@ -16,7 +16,10 @@ Columns added for the review with Nelly:
     person_type   living person ("Living people" category), biography (not living) (births/deaths categories) or
                   not a person
     cosi_top      the COSI the COSI predictor suggests (its most likely of the 21), with cosi_top_score
-    human_cosi    empty: the COSI a person assigns, to fill in by hand
+    human_cosi    the COSI(s) the annotator assigned by hand, main one first (review/human_cosi.csv); empty if not
+                  yet assigned. The annotator saw the COSI predictor's top 3 as a reference.
+    human_note    the annotator's note from that step (review/human_cosi.csv). A change of label proposed there is
+                  written here only: is_compbio keeps the blind-review label, so the review counts do not change.
 
 Only Wikipedia-derived material is written: titles, URLs, Wikipedia short descriptions, scores and labels.
 
@@ -70,8 +73,9 @@ def person_type(categories):
     return "not a person"
 
 
-def add_review_columns(T, recs, class_model):
-    """Estimated class, person type and an empty human_cosi column. recs: title -> downloaded record."""
+def add_review_columns(T, recs, class_model, human=None, notes=None):
+    """Estimated class, person type, human_cosi and human_note (from human / notes: title -> text, empty when
+    missing). recs: title -> downloaded record."""
     missing = [t for t in T.title if t not in recs]
     if missing:
         raise ValueError(f"no downloaded record for: {missing}")
@@ -79,7 +83,8 @@ def add_review_columns(T, recs, class_model):
     T = T.copy()
     T.insert(T.columns.get_loc("score") + 1, "est_class", quality.predict_class(class_model, [r["length"] for r in R]))
     T.insert(T.columns.get_loc("biography") + 1, "person_type", [person_type(r["categories"]) for r in R])
-    T.insert(T.columns.get_loc("cosi_top_score") + 1, "human_cosi", "")
+    T.insert(T.columns.get_loc("cosi_top_score") + 1, "human_cosi", [(human or {}).get(t, "") for t in T.title])
+    T.insert(T.columns.get_loc("human_cosi") + 1, "human_note", [(notes or {}).get(t, "") for t in T.title])
     return T
 
 
@@ -98,13 +103,18 @@ def main(argv=None):
         for r in wd.read_jsonl(os.path.join(args.cache, name)).values():
             recs.setdefault(r["title"], r)
     _, lengths, classes = zip(*quality.labelled_articles(args.cache))
-    T = add_review_columns(T, recs, quality.fit_class_model(lengths, classes))
+    hp = os.path.join(rev, "human_cosi.csv")
+    H = pd.read_csv(hp, keep_default_na=False) if os.path.exists(hp) else pd.DataFrame(columns=["title"])
+    human = dict(zip(H.title, H.get("human_cosi", ""))) if len(H) else {}
+    notes = dict(zip(H.title, H.get("note", ""))) if len(H) else {}
+    T = add_review_columns(T, recs, quality.fit_class_model(lengths, classes), human, notes)
     T.to_csv(args.out, index=False)
     print(f"Wrote {args.out}")
     print(T.is_compbio.value_counts().to_string())
     print(T.labelled_by.value_counts().to_string())
     print(T.est_class.value_counts().to_string())
     print(T.person_type.value_counts().to_string())
+    print(f"human_cosi filled: {int((T.human_cosi != '').sum())} of {len(T)}")
 
 
 if __name__ == "__main__":

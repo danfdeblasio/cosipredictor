@@ -676,7 +676,9 @@ def test_top100_review_columns():
     assert T2.person_type.tolist() == ["living person", "biography (not living)"]
     assert T2.human_cosi.tolist() == ["", ""]
     assert list(T2.columns) == ["title", "score", "est_class", "biography", "person_type", "cosi_top",
-                                "cosi_top_score", "human_cosi"]
+                                "cosi_top_score", "human_cosi", "human_note"]
+    T3 = tl.add_review_columns(T, recs, model, {"a": "BOSC; VarI"}, {"b": "note"})
+    assert T3.human_cosi.tolist() == ["BOSC; VarI", ""] and T3.human_note.tolist() == ["", "note"]
     assert tl.person_type(["Bioinformatics"]) == "not a person"
     with pytest.raises(ValueError):
         tl.add_review_columns(T, {"a": recs["a"]}, model)
