@@ -684,6 +684,17 @@ def test_top100_review_columns():
         tl.add_review_columns(T, {"a": recs["a"]}, model)
 
 
+def test_new_candidates_table_keeps_score_05():
+    import pandas as pd
+    nl = _load("new_candidates_list")
+    D = pd.DataFrame({"title": list("abc"), "url": "u", "description": [None, "d", "e"], "score": [0.6, 0.4, 0.9],
+                      "found_by": "f", "est_class": "Start", "page_bytes": 100, "bio": [False, True, False],
+                      "cosi": "X", "cosi_score": 0.2})
+    T = nl.new_candidates_table(D)
+    assert T.title.tolist() == ["c", "a"] and T["rank"].tolist() == [1, 2]
+    assert T.description.tolist() == ["e", ""]
+
+
 def test_candidate_table_ranks_and_groups():
     import pandas as pd
     cl = _load("candidate_list")
