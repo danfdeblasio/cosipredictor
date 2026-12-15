@@ -630,3 +630,33 @@ def test_best_cutoff_and_confusion():
     T = pd.DataFrame({"label": ["positive (CompBio)", "negative", "negative"],
                                         "says": [True, True, False]})
     assert ll.confusion(T, "says") == {"TP": 1, "FN": 0, "FP": 1, "TN": 1}
+
+
+# --- fig_cosi_scores.py --------------------------------------------------------
+
+def test_youden_best_cutoff_and_counts():
+    fig = _load("fig_cosi_scores")
+    y, s = np.array([0, 0, 0, 1, 1, 1]), np.array([0.1, 0.2, 0.6, 0.5, 0.7, 0.9])
+    _, sens, spec, j, best = fig.youden(y, s)
+    assert best == 0.5 and np.allclose(j, sens + spec - 1)
+    m = fig.at_cutoff(y, s, 0.5)
+    assert (m["TP"], m["FN"], m["FP"], m["TN"]) == (3, 0, 1, 2) and m["accuracy"] == 5 / 6
+
+
+# --- top100_list.py (manual review of the top 100) ---------------------------
+
+
+def test_top100_table_labels_and_sources():
+    import pandas as pd
+    tl = _load("top100_list")
+    pool = pd.DataFrame({"title": list("abcde"), "url": "u", "description": "", "score": [0.5, 0.9, 0.8, 0.7, 0.1],
+                         "bio": False, "cosi": "X", "cosi_score": 0.2, "source": "s"})
+    key = pd.DataFrame({"id": [68, 3, 9], "title": ["b", "c", "zz"]})
+    sheet = pd.DataFrame({"id": [68, 3, 9], "is_compbio (yes/no/unsure)": ["unsure", "yes", "no"]})
+    p3 = pd.DataFrame({"title": ["d", "a"], "is_compbio": ["no", "yes"]})
+    T = tl.top100_table(pool, key, sheet, p3, n=4, blind_n=2)
+    assert T.title.tolist() == ["b", "c", "d", "a"]
+    assert T.is_compbio.tolist() == ["unsure", "yes", "no", "yes"]
+    assert T.labelled_by.tolist() == [tl.BLIND_AI, tl.BLIND, tl.CONFIRMED, tl.CONFIRMED]
+    with pytest.raises(ValueError):
+        tl.top100_table(pool, key, sheet, p3.head(1), n=4, blind_n=2)

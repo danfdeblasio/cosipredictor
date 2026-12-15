@@ -60,12 +60,15 @@ def labelled_frame(sets, A):
     return L, R
 
 
-def evaluate(sets, A, model, folds=5, seed=wd.SEED):
+def score_frame(sets, A, model, folds=5, seed=wd.SEED):
+    """labelled_frame plus one column per method in METHODS (and ent_all), scored as in the report."""
     L, R = labelled_frame(sets, A)
     P_all = model.predict_proba(wd.model_frame(R))
     P_abs = model.predict_proba(wd.model_frame(R, drop=("title", "keywords")))
     P_not = model.predict_proba(wd.model_frame(R, drop=("title",)))
     L["top_all"], L["top_notitle"], L["top_abs"] = P_all.max(1), P_not.max(1), P_abs.max(1)
+    top3 = np.sort(P_all, axis=1)[:, ::-1][:, :3]
+    L["top2_all"], L["top3_all"] = top3[:, :2].sum(1), top3.sum(1)  # sum of the 2 / 3 highest COSI probabilities
     L["var_all"], L["ent_all"] = P_all.var(1), wd.entropy(P_all)
     L["neg_ent_all"] = -L["ent_all"]
     y = L.y.values
@@ -74,6 +77,12 @@ def evaluate(sets, A, model, folds=5, seed=wd.SEED):
     L["lr_cosi"] = cross_val_predict(LogisticRegression(max_iter=2000), X1, y, cv=cv, method="predict_proba")[:, 1]
     txt = [wd.classifier_text(r) for r in R]
     L["lr_text"] = cross_val_predict(wd.step1_classifier(), txt, y, cv=cv, method="predict_proba")[:, 1]
+    return L
+
+
+def evaluate(sets, A, model, folds=5, seed=wd.SEED):
+    L = score_frame(sets, A, model, folds, seed)
+    y = L.y.values
 
     res = {"model_classes": len(model.classes_),
            "n": {k: int(v) for k, v in L.set.value_counts().items()},
