@@ -735,3 +735,25 @@ def test_found_at_cutoff_and_blind_counts():
     assert b["dan"]["other"] == {"yes": 0, "unsure": 1, "no": 1}
     assert b["mine"]["bio"] == {"yes": 1, "unsure": 0, "no": 0}
     assert b["mine"]["other"]["unsure"] == 1
+
+
+def test_lonnie_test_stats_and_summary():
+    import pandas as pd
+    lt = _load("lonnie_test")
+    P = np.array([[0.7, 0.2, 0.1], [0.34, 0.33, 0.33], [0.3, 0.3, 0.4]])
+    s = lt.article_stats(P, ["A", "B", "C"])
+    assert [r["top_cosi"] for r in s] == ["A", "A", "C"] and s[0]["cosis"] == ["A", "B", "C"]
+    assert s[0]["profile"] == [0.7, 0.2, 0.1] and abs(s[0]["range"] - 0.6) < 1e-12
+    df = pd.DataFrame([{"group": g, "article": a, **r} for g, a, r in
+                       zip(["GA (good)", "Not CompBio", "Stub"], ["x", "y", "z"], s)])
+    out = lt.summarize(df)
+    assert out["max_top_not_compbio"] == 0.34 and out["compbio_above"] == 2 and out["compbio_below"] == []
+    assert set(out["groups"]) == {"GA (good)", "Not CompBio", "Stub or C"}
+
+
+def test_lonnie_test_articles_file():
+    import pandas as pd
+    lt = _load("lonnie_test")
+    A = pd.read_csv(lt.ARTICLES)
+    assert A.group.value_counts().to_dict() == {"GA (good)": 10, "Not CompBio": 10, "Stub": 5, "C": 5}
+    assert A[A.group == "Not CompBio"].article.tolist() == lt.NOT_COMPBIO
